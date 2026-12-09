@@ -1,0 +1,78 @@
+{
+ "generated": "2026-11-24",
+ "files_total": 316,
+ "svg_brandsrc": 13,
+ "svg_brandsrc_names": [
+  "GTC-icon-light.svg",
+  "GTC-icon-mono-navy.svg",
+  "GTC-icon-navy.svg",
+  "GTC-mark-mono.svg",
+  "GTC-mark-on-light.svg",
+  "GTC-mark-small-mono.svg",
+  "GTC-mark-small-on-light.svg",
+  "GTC-mark-small.svg",
+  "GTC-mark.svg"
+ ],
+ "svg_web": 63,
+ "svg_web_names": [
+  "apple-touch-icon.svg",
+  "gtc-icon.svg",
+  "gtc-mark.svg",
+  "maskable.svg"
+ ],
+ "png_brandsrc": 51,
+ "android_res_files": 18,
+ "ios_icon_entries": 3,
+ "ios_appearance_variants": 3,
+ "contrast": {
+  "navy/white": 14.25,
+  "navy/cyan": 5.87,
+  "white/cyan": 2.43,
+  "paper/cyan": 2.25,
+  "paper/ink": 15.75,
+  "ink/cyan": 7.0
+ },
+ "mark_percent": 63.67,
+ "maskable_percent": 77.04,
+ "fill_percent": 50.0,
+ "docs_tools": 16,
+ "docs_evidence": 5,
+ "validation_checks": 91,
+ "external_corpus": 57,
+ "files_brand_kit": 199,
+ "files_outside_brand_kit": 117,
+ "brand_kit": {
+  "files": 199,
+  "sections": [
+   "mark",
+   "logo",
+   "colour",
+   "typography",
+   "layout",
+   "stationery",
+   "social",
+   "print",
+   "app",
+   "docs"
+  ],
+  "version": "3.0.0",
+  "mark_revision": "GTC-MARK-1",
+  "mark_hash": "985d1d7d84d71bff",
+  "configurations": [
+   "horizontal",
+   "stacked",
+   "mark-only",
+   "bilingual"
+  ],
+  "typography": "wordmark drawn from the mark; Inter for Latin UI; Kufam for Arabic (UI, numerals, lockup line); Reem Kufi for Arabic display"
+ },
+ "typography": {
+  "wordmark": "drawn from the mark (kit_word.py) — no font",
+  "latin": "Inter Medium / Bold — SIL OFL 1.1",
+  "arabic": "Kufam 400/500 (UI, numbers, lockup) — SIL OFL 1.1",
+  "arabic_display": "Reem Kufi 400/600 — SIL OFL 1.1",
+  "arabic_fallback": "Noto Kufi Arabic 500 — SIL OFL 1.1",
+  "line": "mark pen 46/326 = 0.141 · Kufam alef pen 0.158 · Reem Kufi 0.276",
+  "shaping": "HarfBuzz, bidi runs (RTL words, LTR figures), outlined — zero live text"
+ }
+}

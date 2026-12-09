@@ -1,0 +1,90 @@
+GTC package QA · generated 2026-12-08 15:45
+root: /home/user/gtc-android-icon   zip: GTC-GamalTankCalc-Icon-Package.zip
+  PASS GTC-icon-light.svg           viewBox=0 0 512 512    w=h=1024
+  PASS GTC-icon-mono-navy.svg       viewBox=0 0 512 512    w=h=1024
+  PASS GTC-icon-navy.svg            viewBox=0 0 512 512    w=h=1024
+  PASS GTC-mark-mono.svg            viewBox=0 0 512 512    w=h=512
+  PASS GTC-mark-on-light.svg        viewBox=0 0 512 512    w=h=512
+  PASS GTC-mark-small-mono.svg      viewBox=0 0 512 512    w=h=512
+  PASS GTC-mark-small-on-light.svg  viewBox=0 0 512 512    w=h=512
+  PASS GTC-mark-small.svg           viewBox=0 0 512 512    w=h=512
+  PASS GTC-mark.svg                 viewBox=0 0 512 512    w=h=512
+  PASS apple-touch-icon.svg         viewBox=0 0 512 512    w=h=180
+  PASS gtc-icon.svg                 viewBox=0 0 512 512    w=h=512
+  PASS gtc-mark.svg                 viewBox=0 0 512 512    w=h=512
+  PASS maskable.svg                 viewBox=0 0 512 512    w=h=512
+  PASS brandsrc/GTC-icon-navy-512.png     span= 63.7%  centre=(49.9%,49.9%)
+  PASS brandsrc/GTC-icon-navy-1024.png    span= 63.6%  centre=(49.9%,49.9%)
+  PASS brandsrc/GTC-icon-navy-192.png     span= 64.6%  centre=(49.7%,49.7%)
+  PASS web/apple-touch-icon.png           span= 64.4%  centre=(49.7%,49.7%)
+  PASS web/android-chrome-512x512.png     span= 63.7%  centre=(49.9%,49.9%)
+  PASS radius 202px <= safe 205px
+  PASS span 78.9% >= 72% (regular icon is 63.7%)
+  PASS gtc-icon.svg ships an opaque navy plate
+  PASS transparent mark is NOT referenced by the manifest
+  PASS manifest references the opaque SVG
+  PASS frames found: [(16, 16), (32, 32), (48, 48)]
+  PASS navy/white    14.25:1
+  PASS navy/cyan      5.87:1
+  PASS white/cyan     2.43:1
+  PASS paper/cyan     2.25:1
+  PASS paper/ink     15.75:1
+  PASS ink/cyan        7.0:1
+  PASS ratios below 3:1 are documented, not hidden (WCAG applies to text, not logos)
+  PASS declared 50.0%  ·  path area 50.000000%
+  PASS drawable/ic_launcher_foreground.xml 108dp viewport
+  PASS drawable/ic_launcher_background.xml 108dp viewport
+  PASS drawable/ic_launcher_monochrome.xml 108dp viewport
+  PASS res/mipmap-anydpi-v26/ic_launcher.xml
+  PASS res/mipmap-anydpi-v33/ic_launcher.xml
+  PASS v33 declares <monochrome>
+  PASS v26 must NOT declare <monochrome> (unknown before API 33)
+  PASS rendered bbox centre=(53.94,53.94)dp  radius=31.94dp <= 33dp (66dp safe circle)
+  PASS mipmap-mdpi/ic_launcher.png      (48, 48)
+  PASS mipmap-mdpi/ic_launcher_round.png (48, 48)
+  PASS mipmap-hdpi/ic_launcher.png      (72, 72)
+  PASS mipmap-hdpi/ic_launcher_round.png (72, 72)
+  PASS mipmap-xhdpi/ic_launcher.png      (96, 96)
+  PASS mipmap-xhdpi/ic_launcher_round.png (96, 96)
+  PASS mipmap-xxhdpi/ic_launcher.png      (144, 144)
+  PASS mipmap-xxhdpi/ic_launcher_round.png (144, 144)
+  PASS mipmap-xxxhdpi/ic_launcher.png      (192, 192)
+  PASS mipmap-xxxhdpi/ic_launcher_round.png (192, 192)
+  PASS web/favicon.ico
+  PASS web/favicon-16x16.png
+  PASS web/favicon-32x32.png
+  PASS web/apple-touch-icon.png
+  PASS web/android-chrome-192x192.png
+  PASS web/android-chrome-512x512.png
+  PASS web/maskable-512x512.png
+  PASS web/manifest.webmanifest
+  PASS web/gtc-mark.svg
+  PASS web/head-snippet.html
+  PASS web/apple-touch-icon.svg
+  PASS manifest has a maskable icon
+  PASS manifest has an SVG icon
+  PASS web/maskable.svg present
+  PASS favicon-16x16.png
+  PASS favicon-32x32.png
+  PASS favicon-48x48.png
+  PASS manifest lists the 48px favicon
+  PASS brandsrc/GTC-mark-small-16.png
+  PASS brandsrc/GTC-mark-small-24.png
+  PASS brandsrc/GTC-mark-small-32.png
+  PASS brandsrc/GTC-mark-small-48.png
+  PASS Contents.json ↔ files (3 entries)
+  PASS Assets.xcassets/Contents.json
+  PASS all 3 iOS icons square
+  PASS archive readable (367 entries)
+  PASS every file on disk is in the ZIP (missing: none)
+  PASS ZIP contains no stray files (extra: none)
+  PASS checks.txt shipped inside the ZIP
+  PASS checks.txt file count is current (316 vs 316)
+  PASS checks.txt zip count is current (316 vs 316)
+  PASS foreground mark spans 0.588 of 108dp (target 0.593)
+  PASS foreground mark centred at x=0.498
+  PASS 316 files in the package folder
+  PASS ZIP entry count (316) equals folder file count (316)
+
+──────────────────────────────────────────────────────────────
+RESULT: 0 failure(s) · 85 checks
