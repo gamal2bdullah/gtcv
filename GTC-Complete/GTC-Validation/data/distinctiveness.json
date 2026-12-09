@@ -1,0 +1,694 @@
+{
+ "summary": {
+  "gtc": "/home/user/validation/evidence/gtc_1024.png",
+  "corpus_size": 57,
+  "corpus_sources": {
+   "Google Play": 30,
+   "App Store": 27
+  },
+  "nearest_5_to_gtc": [
+   {
+    "src": "Google Play",
+    "id": "ltd.tcool.tankvolume",
+    "name": "Tank Volume &amp; Level Calculator",
+    "dhash_distance": 0.3281,
+    "colour_distance": 0.2652,
+    "edge_profile_distance": 0.2554,
+    "combined": 0.2947,
+    "nn_to_other_competitor": 0.3203
+   },
+   {
+    "src": "App Store",
+    "id": "6794287611",
+    "name": "Tank Volume Log",
+    "dhash_distance": 0.4102,
+    "colour_distance": 0.6867,
+    "edge_profile_distance": 0.2237,
+    "combined": 0.4558,
+    "nn_to_other_competitor": 0.4062
+   },
+   {
+    "src": "App Store",
+    "id": "6733244455",
+    "name": "Tank Gauge Rutland",
+    "dhash_distance": 0.3555,
+    "colour_distance": 0.9122,
+    "edge_profile_distance": 0.1457,
+    "combined": 0.4805,
+    "nn_to_other_competitor": 0.3672
+   },
+   {
+    "src": "App Store",
+    "id": "6816670806",
+    "name": "TankPup – Tank Monitoring",
+    "dhash_distance": 0.4609,
+    "colour_distance": 0.7494,
+    "edge_profile_distance": 0.17,
+    "combined": 0.4893,
+    "nn_to_other_competitor": 0.3633
+   },
+   {
+    "src": "App Store",
+    "id": "1527507937",
+    "name": "Fuel Tank Charts",
+    "dhash_distance": 0.3281,
+    "colour_distance": 0.9256,
+    "edge_profile_distance": 0.2463,
+    "combined": 0.491,
+    "nn_to_other_competitor": 0.3359
+   }
+  ],
+  "farthest_3_from_gtc": [
+   {
+    "src": "Google Play",
+    "id": "com.binaryandbricks.tankvolume",
+    "name": "Tank Volume Calculator A1 Pro",
+    "dhash_distance": 0.4688,
+    "colour_distance": 0.965,
+    "edge_profile_distance": 0.4188,
+    "combined": 0.6076,
+    "nn_to_other_competitor": 0.3633
+   },
+   {
+    "src": "App Store",
+    "id": "6777714251",
+    "name": "Dipgauge: Oil Tank Gauge",
+    "dhash_distance": 0.4805,
+    "colour_distance": 0.9797,
+    "edge_profile_distance": 0.3719,
+    "combined": 0.6085,
+    "nn_to_other_competitor": 0.3516
+   },
+   {
+    "src": "App Store",
+    "id": "6466607919",
+    "name": "Tank Sensor by EchoCheck",
+    "dhash_distance": 0.582,
+    "colour_distance": 0.9581,
+    "edge_profile_distance": 0.3743,
+    "combined": 0.6533,
+    "nn_to_other_competitor": 0.4297
+   }
+  ],
+  "median_combined_distance": 0.542,
+  "min_combined_distance": 0.2947,
+  "corpus_pairwise": {
+   "n_pairs_closer_than_gtc_nearest": 5,
+   "closest_pairs": [
+    {
+     "a": "Tank volume",
+     "b": "Tank volume",
+     "d": 0.0
+    }
+   ],
+   "n_pairs": 1596,
+   "percentiles": {
+    "p1": 0.3553,
+    "p5": 0.4,
+    "p10": 0.4467,
+    "p25": 0.53,
+    "p50": 0.5711,
+    "p75": 0.6026
+   },
+   "min": 0.0
+  },
+  "corpus_internal_nn": {
+   "mean": 0.3163,
+   "median": 0.3398,
+   "min": 0.0,
+   "n_pairs_closer_than_0.10": 4
+  }
+ },
+ "all": [
+  {
+   "src": "Google Play",
+   "id": "ltd.tcool.tankvolume",
+   "name": "Tank Volume &amp; Level Calculator",
+   "dhash_distance": 0.3281,
+   "colour_distance": 0.2652,
+   "edge_profile_distance": 0.2554,
+   "combined": 0.2947,
+   "nn_to_other_competitor": 0.3203
+  },
+  {
+   "src": "App Store",
+   "id": "6794287611",
+   "name": "Tank Volume Log",
+   "dhash_distance": 0.4102,
+   "colour_distance": 0.6867,
+   "edge_profile_distance": 0.2237,
+   "combined": 0.4558,
+   "nn_to_other_competitor": 0.4062
+  },
+  {
+   "src": "App Store",
+   "id": "6733244455",
+   "name": "Tank Gauge Rutland",
+   "dhash_distance": 0.3555,
+   "colour_distance": 0.9122,
+   "edge_profile_distance": 0.1457,
+   "combined": 0.4805,
+   "nn_to_other_competitor": 0.3672
+  },
+  {
+   "src": "App Store",
+   "id": "6816670806",
+   "name": "TankPup – Tank Monitoring",
+   "dhash_distance": 0.4609,
+   "colour_distance": 0.7494,
+   "edge_profile_distance": 0.17,
+   "combined": 0.4893,
+   "nn_to_other_competitor": 0.3633
+  },
+  {
+   "src": "App Store",
+   "id": "1527507937",
+   "name": "Fuel Tank Charts",
+   "dhash_distance": 0.3281,
+   "colour_distance": 0.9256,
+   "edge_profile_distance": 0.2463,
+   "combined": 0.491,
+   "nn_to_other_competitor": 0.3359
+  },
+  {
+   "src": "App Store",
+   "id": "6636179912",
+   "name": "Smart Tank",
+   "dhash_distance": 0.4492,
+   "colour_distance": 0.8152,
+   "edge_profile_distance": 0.148,
+   "combined": 0.4988,
+   "nn_to_other_competitor": 0.2578
+  },
+  {
+   "src": "App Store",
+   "id": "1446310729",
+   "name": "TankMate Level Monitoring",
+   "dhash_distance": 0.4062,
+   "colour_distance": 0.841,
+   "edge_profile_distance": 0.2176,
+   "combined": 0.499,
+   "nn_to_other_competitor": 0.3164
+  },
+  {
+   "src": "App Store",
+   "id": "6547868048",
+   "name": "Tank Levels",
+   "dhash_distance": 0.4102,
+   "colour_distance": 0.8145,
+   "edge_profile_distance": 0.2491,
+   "combined": 0.4992,
+   "nn_to_other_competitor": 0.2578
+  },
+  {
+   "src": "Google Play",
+   "id": "com.trickuweb.tankcalculator",
+   "name": "Tank Volume Calculator App",
+   "dhash_distance": 0.332,
+   "colour_distance": 0.9599,
+   "edge_profile_distance": 0.2355,
+   "combined": 0.5011,
+   "nn_to_other_competitor": 0.3086
+  },
+  {
+   "src": "Google Play",
+   "id": "tank.volume.calculator",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.4023,
+   "colour_distance": 0.8004,
+   "edge_profile_distance": 0.3238,
+   "combined": 0.5061,
+   "nn_to_other_competitor": 0.3555
+  },
+  {
+   "src": "Google Play",
+   "id": "ru.sotnikov.tankvolumepay",
+   "name": "Tank volume Pro",
+   "dhash_distance": 0.3711,
+   "colour_distance": 0.9047,
+   "edge_profile_distance": 0.2508,
+   "combined": 0.5071,
+   "nn_to_other_competitor": 0.3516
+  },
+  {
+   "src": "App Store",
+   "id": "6740408096",
+   "name": "Tank Gauge B&B",
+   "dhash_distance": 0.3711,
+   "colour_distance": 0.906,
+   "edge_profile_distance": 0.2697,
+   "combined": 0.5113,
+   "nn_to_other_competitor": 0.293
+  },
+  {
+   "src": "Google Play",
+   "id": "com.barchinet.tankvolume",
+   "name": "Tank Volume",
+   "dhash_distance": 0.5273,
+   "colour_distance": 0.6823,
+   "edge_profile_distance": 0.252,
+   "combined": 0.5188,
+   "nn_to_other_competitor": 0.3984
+  },
+  {
+   "src": "App Store",
+   "id": "1358245539",
+   "name": "Tank Volume & Capacity",
+   "dhash_distance": 0.4336,
+   "colour_distance": 0.8333,
+   "edge_profile_distance": 0.2621,
+   "combined": 0.5192,
+   "nn_to_other_competitor": 0.3398
+  },
+  {
+   "src": "Google Play",
+   "id": "com.philipm.tank_calculator",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.3906,
+   "colour_distance": 0.8922,
+   "edge_profile_distance": 0.3024,
+   "combined": 0.5234,
+   "nn_to_other_competitor": 0.3242
+  },
+  {
+   "src": "App Store",
+   "id": "6746115438",
+   "name": "Tank Gauge Fuel1",
+   "dhash_distance": 0.4414,
+   "colour_distance": 0.9066,
+   "edge_profile_distance": 0.1587,
+   "combined": 0.5244,
+   "nn_to_other_competitor": 0.2734
+  },
+  {
+   "src": "App Store",
+   "id": "432881871",
+   "name": "Aquarium Planner & Tank Math",
+   "dhash_distance": 0.4336,
+   "colour_distance": 0.8301,
+   "edge_profile_distance": 0.2961,
+   "combined": 0.525,
+   "nn_to_other_competitor": 0.418
+  },
+  {
+   "src": "App Store",
+   "id": "1381515840",
+   "name": "Intelli-Tank",
+   "dhash_distance": 0.4258,
+   "colour_distance": 0.8595,
+   "edge_profile_distance": 0.2815,
+   "combined": 0.527,
+   "nn_to_other_competitor": 0.2617
+  },
+  {
+   "src": "Google Play",
+   "id": "ru.knnv.cisterna",
+   "name": "Tank volume",
+   "dhash_distance": 0.3984,
+   "colour_distance": 0.8905,
+   "edge_profile_distance": 0.3102,
+   "combined": 0.5284,
+   "nn_to_other_competitor": 0.293
+  },
+  {
+   "src": "Google Play",
+   "id": "com.v.s.Volume_tanks",
+   "name": "Tank volume",
+   "dhash_distance": 0.4531,
+   "colour_distance": 0.8497,
+   "edge_profile_distance": 0.2656,
+   "combined": 0.5346,
+   "nn_to_other_competitor": 0.0
+  },
+  {
+   "src": "Google Play",
+   "id": "com.v.s.Volume_tanks_f",
+   "name": "Tank volume",
+   "dhash_distance": 0.4531,
+   "colour_distance": 0.8497,
+   "edge_profile_distance": 0.2656,
+   "combined": 0.5346,
+   "nn_to_other_competitor": 0.0
+  },
+  {
+   "src": "Google Play",
+   "id": "lar.capv.tankvolume",
+   "name": "Tank Volume",
+   "dhash_distance": 0.4531,
+   "colour_distance": 0.8611,
+   "edge_profile_distance": 0.2546,
+   "combined": 0.5358,
+   "nn_to_other_competitor": 0.3945
+  },
+  {
+   "src": "Google Play",
+   "id": "com.tankvolumecalculator.aquariumwatervolumecalculator",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.4062,
+   "colour_distance": 0.917,
+   "edge_profile_distance": 0.2889,
+   "combined": 0.536,
+   "nn_to_other_competitor": 0.3242
+  },
+  {
+   "src": "Google Play",
+   "id": "com.pixelsdo.tankvolumecalculatorpro",
+   "name": "Tank Volume Calculator Pro",
+   "dhash_distance": 0.418,
+   "colour_distance": 0.9331,
+   "edge_profile_distance": 0.2396,
+   "combined": 0.5368,
+   "nn_to_other_competitor": 0.3516
+  },
+  {
+   "src": "App Store",
+   "id": "6502288095",
+   "name": "Tank Gauge",
+   "dhash_distance": 0.4453,
+   "colour_distance": 0.931,
+   "edge_profile_distance": 0.1795,
+   "combined": 0.5379,
+   "nn_to_other_competitor": 0.332
+  },
+  {
+   "src": "App Store",
+   "id": "1600221089",
+   "name": "TankLvlPro",
+   "dhash_distance": 0.3828,
+   "colour_distance": 0.9982,
+   "edge_profile_distance": 0.2364,
+   "combined": 0.5381,
+   "nn_to_other_competitor": 0.3125
+  },
+  {
+   "src": "Google Play",
+   "id": "com.sumitindia.sumit_calculator",
+   "name": "Sumit Tank Volume Calculator",
+   "dhash_distance": 0.4102,
+   "colour_distance": 0.9701,
+   "edge_profile_distance": 0.2216,
+   "combined": 0.5404,
+   "nn_to_other_competitor": 0.3125
+  },
+  {
+   "src": "Google Play",
+   "id": "ru.sotnikov.tankvolume",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.4375,
+   "colour_distance": 0.8667,
+   "edge_profile_distance": 0.3146,
+   "combined": 0.5417,
+   "nn_to_other_competitor": 0.3516
+  },
+  {
+   "src": "Google Play",
+   "id": "com.regaltanks.tankcalculator",
+   "name": "Tank Calc Volume Calculator",
+   "dhash_distance": 0.3672,
+   "colour_distance": 0.9639,
+   "edge_profile_distance": 0.3463,
+   "combined": 0.542,
+   "nn_to_other_competitor": 0.3281
+  },
+  {
+   "src": "Google Play",
+   "id": "ca.energeticcode.tankcalculator",
+   "name": "Tank Calculator",
+   "dhash_distance": 0.4805,
+   "colour_distance": 0.7919,
+   "edge_profile_distance": 0.3215,
+   "combined": 0.5421,
+   "nn_to_other_competitor": 0.375
+  },
+  {
+   "src": "Google Play",
+   "id": "com.volumecals",
+   "name": "Volume calculator",
+   "dhash_distance": 0.4492,
+   "colour_distance": 0.9222,
+   "edge_profile_distance": 0.2061,
+   "combined": 0.5425,
+   "nn_to_other_competitor": 0.4336
+  },
+  {
+   "src": "App Store",
+   "id": "6757333240",
+   "name": "Tank Volume Calc: Dip Chart",
+   "dhash_distance": 0.4258,
+   "colour_distance": 0.9191,
+   "edge_profile_distance": 0.2709,
+   "combined": 0.5428,
+   "nn_to_other_competitor": 0.3008
+  },
+  {
+   "src": "Google Play",
+   "id": "com.sanca.tankvolume",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.4531,
+   "colour_distance": 0.9526,
+   "edge_profile_distance": 0.1649,
+   "combined": 0.5453,
+   "nn_to_other_competitor": 0.3711
+  },
+  {
+   "src": "App Store",
+   "id": "981959807",
+   "name": "Mopeka TankCheck",
+   "dhash_distance": 0.4258,
+   "colour_distance": 0.9174,
+   "edge_profile_distance": 0.303,
+   "combined": 0.5487,
+   "nn_to_other_competitor": 0.2695
+  },
+  {
+   "src": "App Store",
+   "id": "6740401902",
+   "name": "Tank Volume Calculation",
+   "dhash_distance": 0.5,
+   "colour_distance": 0.743,
+   "edge_profile_distance": 0.3875,
+   "combined": 0.5504,
+   "nn_to_other_competitor": 0.3789
+  },
+  {
+   "src": "App Store",
+   "id": "6778797222",
+   "name": "Gas Tank App",
+   "dhash_distance": 0.4414,
+   "colour_distance": 0.8977,
+   "edge_profile_distance": 0.3055,
+   "combined": 0.5511,
+   "nn_to_other_competitor": 0.4219
+  },
+  {
+   "src": "App Store",
+   "id": "6740514231",
+   "name": "Level Tank",
+   "dhash_distance": 0.4727,
+   "colour_distance": 0.8786,
+   "edge_profile_distance": 0.2689,
+   "combined": 0.5537,
+   "nn_to_other_competitor": 0.4023
+  },
+  {
+   "src": "Google Play",
+   "id": "com.sklabs.tankvolumecalc",
+   "name": "Tank Volume Calc",
+   "dhash_distance": 0.4883,
+   "colour_distance": 0.9231,
+   "edge_profile_distance": 0.183,
+   "combined": 0.5577,
+   "nn_to_other_competitor": 0.2734
+  },
+  {
+   "src": "App Store",
+   "id": "987275635",
+   "name": "Tank Utility",
+   "dhash_distance": 0.4375,
+   "colour_distance": 0.9386,
+   "edge_profile_distance": 0.2883,
+   "combined": 0.558,
+   "nn_to_other_competitor": 0.2969
+  },
+  {
+   "src": "Google Play",
+   "id": "com.whooshxd.behalterinhalt",
+   "name": "Tank volume",
+   "dhash_distance": 0.4805,
+   "colour_distance": 0.9042,
+   "edge_profile_distance": 0.2706,
+   "combined": 0.5656,
+   "nn_to_other_competitor": 0.3438
+  },
+  {
+   "src": "Google Play",
+   "id": "app.tankvolumecalculator",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.5039,
+   "colour_distance": 0.8612,
+   "edge_profile_distance": 0.2776,
+   "combined": 0.5658,
+   "nn_to_other_competitor": 0.3828
+  },
+  {
+   "src": "App Store",
+   "id": "1438564235",
+   "name": "Gremlin Tank Monitoring",
+   "dhash_distance": 0.4336,
+   "colour_distance": 0.9953,
+   "edge_profile_distance": 0.267,
+   "combined": 0.5688,
+   "nn_to_other_competitor": 0.3438
+  },
+  {
+   "src": "App Store",
+   "id": "6747981406",
+   "name": "Tank App - Fluid Logistics",
+   "dhash_distance": 0.4219,
+   "colour_distance": 0.9425,
+   "edge_profile_distance": 0.3901,
+   "combined": 0.5717,
+   "nn_to_other_competitor": 0.2852
+  },
+  {
+   "src": "App Store",
+   "id": "1606666157",
+   "name": "Fuel Density and Volume Calc",
+   "dhash_distance": 0.4727,
+   "colour_distance": 0.8415,
+   "edge_profile_distance": 0.4284,
+   "combined": 0.5745,
+   "nn_to_other_competitor": 0.1211
+  },
+  {
+   "src": "App Store",
+   "id": "6751470980",
+   "name": "Tank_Level",
+   "dhash_distance": 0.5195,
+   "colour_distance": 0.87,
+   "edge_profile_distance": 0.2932,
+   "combined": 0.5794,
+   "nn_to_other_competitor": 0.3398
+  },
+  {
+   "src": "Google Play",
+   "id": "com.trelleborg.tss.avc",
+   "name": "Area Volume Calculator",
+   "dhash_distance": 0.4219,
+   "colour_distance": 0.9483,
+   "edge_profile_distance": 0.424,
+   "combined": 0.5802,
+   "nn_to_other_competitor": 0.3672
+  },
+  {
+   "src": "Google Play",
+   "id": "com.alcordo.aquariumvolumecalculator",
+   "name": "Aquarium Volume Calculator",
+   "dhash_distance": 0.5078,
+   "colour_distance": 0.8682,
+   "edge_profile_distance": 0.3434,
+   "combined": 0.5831,
+   "nn_to_other_competitor": 0.4141
+  },
+  {
+   "src": "Google Play",
+   "id": "com.calculatorio.tank_volume",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.3984,
+   "colour_distance": 0.955,
+   "edge_profile_distance": 0.4887,
+   "combined": 0.5835,
+   "nn_to_other_competitor": 0.0781
+  },
+  {
+   "src": "Google Play",
+   "id": "com.hilti.mobile.volcalc",
+   "name": "Hilti Volume Calculator",
+   "dhash_distance": 0.5156,
+   "colour_distance": 0.925,
+   "edge_profile_distance": 0.2446,
+   "combined": 0.5842,
+   "nn_to_other_competitor": 0.3359
+  },
+  {
+   "src": "Google Play",
+   "id": "com.calculatorio.cylinder_volume",
+   "name": "Cylinder Volume Calculator",
+   "dhash_distance": 0.4062,
+   "colour_distance": 0.9452,
+   "edge_profile_distance": 0.4887,
+   "combined": 0.5844,
+   "nn_to_other_competitor": 0.0781
+  },
+  {
+   "src": "Google Play",
+   "id": "com.zaptrapp.fueldensityandvolumecalculator",
+   "name": "Fuel Density &amp; Tank Volume",
+   "dhash_distance": 0.4844,
+   "colour_distance": 0.8352,
+   "edge_profile_distance": 0.4632,
+   "combined": 0.5854,
+   "nn_to_other_competitor": 0.1211
+  },
+  {
+   "src": "App Store",
+   "id": "6449375033",
+   "name": "Tank Measure: Volume Calc",
+   "dhash_distance": 0.4883,
+   "colour_distance": 0.9292,
+   "edge_profile_distance": 0.3175,
+   "combined": 0.5864,
+   "nn_to_other_competitor": 0.4062
+  },
+  {
+   "src": "Google Play",
+   "id": "com.itech.tankcalculator",
+   "name": "Tank Volume Calculator",
+   "dhash_distance": 0.4922,
+   "colour_distance": 0.934,
+   "edge_profile_distance": 0.3685,
+   "combined": 0.6,
+   "nn_to_other_competitor": 0.3945
+  },
+  {
+   "src": "Google Play",
+   "id": "com.pixelsdo.tankvolumecalculator",
+   "name": "Tank Volume",
+   "dhash_distance": 0.5391,
+   "colour_distance": 0.9318,
+   "edge_profile_distance": 0.2761,
+   "combined": 0.6043,
+   "nn_to_other_competitor": 0.4023
+  },
+  {
+   "src": "Google Play",
+   "id": "com.binaryandbricks.tankvolume",
+   "name": "Tank Volume Calculator A1 Pro",
+   "dhash_distance": 0.4688,
+   "colour_distance": 0.965,
+   "edge_profile_distance": 0.4188,
+   "combined": 0.6076,
+   "nn_to_other_competitor": 0.3633
+  },
+  {
+   "src": "App Store",
+   "id": "6777714251",
+   "name": "Dipgauge: Oil Tank Gauge",
+   "dhash_distance": 0.4805,
+   "colour_distance": 0.9797,
+   "edge_profile_distance": 0.3719,
+   "combined": 0.6085,
+   "nn_to_other_competitor": 0.3516
+  },
+  {
+   "src": "App Store",
+   "id": "6466607919",
+   "name": "Tank Sensor by EchoCheck",
+   "dhash_distance": 0.582,
+   "colour_distance": 0.9581,
+   "edge_profile_distance": 0.3743,
+   "combined": 0.6533,
+   "nn_to_other_competitor": 0.4297
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+size,variant,degradation,nearest_competitor,distance_to_nearest,runner_up_distance,margin,distinct
+256,navy,clean,Tank Volume &amp; Level Calculator,0.3174,0.4702,0.1528,True
+256,navy,blur,Tank Volume &amp; Level Calculator,0.3245,0.4597,0.1352,True
+256,navy,jpeg,Tank Volume &amp; Level Calculator,0.3167,0.4674,0.1507,True
+256,mono,clean,Tank Gauge Fuel1,0.3388,0.3504,0.0117,True
+256,mono,blur,Tank Gauge Fuel1,0.3346,0.3519,0.0173,True
+256,mono,jpeg,Tank Gauge Fuel1,0.3436,0.3515,0.0079,True
+128,navy,clean,Tank Volume &amp; Level Calculator,0.3195,0.4674,0.1479,True
+128,navy,blur,Tank Volume &amp; Level Calculator,0.3154,0.4574,0.142,True
+128,navy,jpeg,Tank Volume &amp; Level Calculator,0.3294,0.4524,0.123,True
+128,mono,clean,Tank Gauge Fuel1,0.3346,0.3521,0.0174,True
+128,mono,blur,Tank Gauge Fuel1,0.3306,0.3513,0.0206,True
+128,mono,jpeg,Tank_Level,0.3577,0.3623,0.0046,True
+64,navy,clean,Tank Volume &amp; Level Calculator,0.3341,0.4644,0.1303,True
+64,navy,blur,Tank Volume &amp; Level Calculator,0.3142,0.4446,0.1304,True
+64,navy,jpeg,Tank Volume &amp; Level Calculator,0.3691,0.4397,0.0705,True
+64,mono,clean,Tank Gauge Fuel1,0.3359,0.3422,0.0064,True
+64,mono,blur,Tank Gauge Fuel1,0.3368,0.3436,0.0068,True
+64,mono,jpeg,Tank_Level,0.3567,0.3633,0.0066,True
+48,navy,clean,Tank Volume &amp; Level Calculator,0.3415,0.4557,0.1142,True
+48,navy,blur,Tank Volume &amp; Level Calculator,0.3117,0.4414,0.1297,True
+48,navy,jpeg,Tank Volume &amp; Level Calculator,0.3697,0.4317,0.0621,True
+48,mono,clean,Tank Gauge Fuel1,0.3249,0.3454,0.0206,True
+48,mono,blur,Tank Gauge Fuel1,0.3226,0.3456,0.023,True
+48,mono,jpeg,Tank_Level,0.3326,0.3549,0.0223,True
+32,navy,clean,Tank Volume &amp; Level Calculator,0.335,0.463,0.128,True
+32,navy,blur,Tank Volume &amp; Level Calculator,0.3063,0.4545,0.1482,True
+32,navy,jpeg,Tank Volume &amp; Level Calculator,0.4336,0.4562,0.0225,True
+32,mono,clean,Tank Gauge Fuel1,0.3204,0.3341,0.0137,True
+32,mono,blur,Tank Gauge Fuel1,0.3107,0.3274,0.0167,True
+32,mono,jpeg,Tank_Level,0.3686,0.3977,0.0292,True
+24,navy,clean,Tank Volume &amp; Level Calculator,0.3144,0.4489,0.1346,True
+24,navy,blur,Tank Volume &amp; Level Calculator,0.3155,0.4368,0.1213,True
+24,navy,jpeg,Tank Volume &amp; Level Calculator,0.4237,0.4285,0.0049,True
+24,mono,clean,Tank_Level,0.3119,0.3218,0.0099,True
+24,mono,blur,Tank Gauge Fuel1,0.3092,0.3276,0.0184,True
+24,mono,jpeg,Tank Volume Calculator,0.3656,0.3688,0.0032,True
+16,navy,clean,Tank Volume &amp; Level Calculator,0.3371,0.4613,0.1241,True
+16,navy,blur,Tank Volume &amp; Level Calculator,0.3247,0.4397,0.115,True
+16,navy,jpeg,Tank Volume &amp; Level Calculator,0.4375,0.4397,0.0023,True
+16,mono,clean,Tank Gauge Fuel1,0.3171,0.3407,0.0236,True
+16,mono,blur,Tank Gauge Fuel1,0.313,0.32,0.007,True
+16,mono,jpeg,Tank_Level,0.3924,0.3972,0.0047,True

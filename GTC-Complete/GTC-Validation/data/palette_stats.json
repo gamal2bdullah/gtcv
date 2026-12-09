@@ -1,0 +1,669 @@
+{
+ "gtc": {
+  "name": "GTC (ours)",
+  "bg_family": "blue",
+  "bg_rgb": [
+   18,
+   42,
+   78
+  ],
+  "cyan_pixels": 0.0819,
+  "navy_pixels": 0.7517
+ },
+ "corpus_n": 57,
+ "background_families": {
+  "white / light grey": 25,
+  "near-black": 11,
+  "blue": 6,
+  "navy / deep blue": 5,
+  "green": 3,
+  "cyan / teal": 2,
+  "yellow / gold": 2,
+  "red / orange": 1,
+  "purple / magenta": 1,
+  "grey": 1
+ },
+ "share_with_blue_or_navy_ground": 0.193,
+ "share_with_cyan_accent_over_2pct": 0.474,
+ "share_with_both_blue_ground_and_cyan_accent": 0.105,
+ "rows": [
+  {
+   "name": "GTC (ours)",
+   "bg_family": "blue",
+   "bg_rgb": [
+    18,
+    42,
+    78
+   ],
+   "cyan_pixels": 0.0819,
+   "navy_pixels": 0.7517
+  },
+  {
+   "name": "app.tankvolumecalculator",
+   "bg_family": "blue",
+   "bg_rgb": [
+    6,
+    42,
+    174
+   ],
+   "cyan_pixels": 0.0229,
+   "navy_pixels": 0.0005
+  },
+  {
+   "name": "ca.energeticcode.tankcalculator",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.2356,
+   "navy_pixels": 0.109
+  },
+  {
+   "name": "com.alcordo.aquariumvolumecalculator",
+   "bg_family": "red / orange",
+   "bg_rgb": [
+    255,
+    6,
+    6
+   ],
+   "cyan_pixels": 0.0037,
+   "navy_pixels": 0.004
+  },
+  {
+   "name": "com.barchinet.tankvolume",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    6,
+    18,
+    54
+   ],
+   "cyan_pixels": 0.3304,
+   "navy_pixels": 0.4532
+  },
+  {
+   "name": "com.binaryandbricks.tankvolume",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    6,
+    6,
+    6
+   ],
+   "cyan_pixels": 0.3789,
+   "navy_pixels": 0.0029
+  },
+  {
+   "name": "com.calculatorio.cylinder_volume",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    30,
+    42,
+    54
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.8524
+  },
+  {
+   "name": "com.calculatorio.tank_volume",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    30,
+    42,
+    54
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.887
+  },
+  {
+   "name": "com.hilti.mobile.volcalc",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "com.itech.tankcalculator",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    6,
+    6,
+    6
+   ],
+   "cyan_pixels": 0.1876,
+   "navy_pixels": 0.003
+  },
+  {
+   "name": "com.philipm.tank_calculator",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0065
+  },
+  {
+   "name": "com.pixelsdo.tankvolumecalculator",
+   "bg_family": "cyan / teal",
+   "bg_rgb": [
+    210,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.1329,
+   "navy_pixels": 0.0092
+  },
+  {
+   "name": "com.pixelsdo.tankvolumecalculatorpro",
+   "bg_family": "cyan / teal",
+   "bg_rgb": [
+    210,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.1345,
+   "navy_pixels": 0.0078
+  },
+  {
+   "name": "com.regaltanks.tankcalculator",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    30,
+    30,
+    30
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0078
+  },
+  {
+   "name": "com.sanca.tankvolume",
+   "bg_family": "green",
+   "bg_rgb": [
+    30,
+    150,
+    42
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "com.sklabs.tankvolumecalc",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "com.sumitindia.sumit_calculator",
+   "bg_family": "blue",
+   "bg_rgb": [
+    54,
+    66,
+    78
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0158
+  },
+  {
+   "name": "com.tankvolumecalculator.aquariumwatervolumecalculator",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    246,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.0181,
+   "navy_pixels": 0.0115
+  },
+  {
+   "name": "com.trelleborg.tss.avc",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    30,
+    30,
+    30
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "com.trickuweb.tankcalculator",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    18,
+    18,
+    18
+   ],
+   "cyan_pixels": 0.071,
+   "navy_pixels": 0.0079
+  },
+  {
+   "name": "com.v.s.Volume_tanks",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.1456,
+   "navy_pixels": 0.0732
+  },
+  {
+   "name": "com.v.s.Volume_tanks_f",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.1456,
+   "navy_pixels": 0.0732
+  },
+  {
+   "name": "com.volumecals",
+   "bg_family": "purple / magenta",
+   "bg_rgb": [
+    150,
+    66,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "com.whooshxd.behalterinhalt",
+   "bg_family": "navy / deep blue",
+   "bg_rgb": [
+    18,
+    162,
+    162
+   ],
+   "cyan_pixels": 0.6671,
+   "navy_pixels": 0.1227
+  },
+  {
+   "name": "com.zaptrapp.fueldensityandvolumecalculator",
+   "bg_family": "blue",
+   "bg_rgb": [
+    6,
+    126,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0018
+  },
+  {
+   "name": "lar.capv.tankvolume",
+   "bg_family": "yellow / gold",
+   "bg_rgb": [
+    246,
+    174,
+    66
+   ],
+   "cyan_pixels": 0.132,
+   "navy_pixels": 0.0067
+  },
+  {
+   "name": "ltd.tcool.tankvolume",
+   "bg_family": "navy / deep blue",
+   "bg_rgb": [
+    6,
+    54,
+    102
+   ],
+   "cyan_pixels": 0.0963,
+   "navy_pixels": 0.8571
+  },
+  {
+   "name": "ru.knnv.cisterna",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "ru.sotnikov.tankvolume",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.253,
+   "navy_pixels": 0.0146
+  },
+  {
+   "name": "ru.sotnikov.tankvolumepay",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.2627,
+   "navy_pixels": 0.0109
+  },
+  {
+   "name": "tank.volume.calculator",
+   "bg_family": "navy / deep blue",
+   "bg_rgb": [
+    18,
+    114,
+    174
+   ],
+   "cyan_pixels": 0.7172,
+   "navy_pixels": 0.1292
+  },
+  {
+   "name": "1358245539",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    246,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.0126,
+   "navy_pixels": 0.004
+  },
+  {
+   "name": "1381515840",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0257,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "1438564235",
+   "bg_family": "green",
+   "bg_rgb": [
+    102,
+    162,
+    66
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "1446310729",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.1649,
+   "navy_pixels": 0.0002
+  },
+  {
+   "name": "1527507937",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "1600221089",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    6,
+    6,
+    6
+   ],
+   "cyan_pixels": 0.2335,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "1606666157",
+   "bg_family": "blue",
+   "bg_rgb": [
+    18,
+    90,
+    210
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "432881871",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    6,
+    6,
+    6
+   ],
+   "cyan_pixels": 0.1602,
+   "navy_pixels": 0.1219
+  },
+  {
+   "name": "6449375033",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    246,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0306
+  },
+  {
+   "name": "6466607919",
+   "bg_family": "yellow / gold",
+   "bg_rgb": [
+    246,
+    222,
+    42
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6502288095",
+   "bg_family": "blue",
+   "bg_rgb": [
+    18,
+    30,
+    126
+   ],
+   "cyan_pixels": 0.0015,
+   "navy_pixels": 0.0031
+  },
+  {
+   "name": "6547868048",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.189,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6636179912",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.2251,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6733244455",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6740401902",
+   "bg_family": "navy / deep blue",
+   "bg_rgb": [
+    18,
+    102,
+    150
+   ],
+   "cyan_pixels": 0.2615,
+   "navy_pixels": 0.134
+  },
+  {
+   "name": "6740408096",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6740514231",
+   "bg_family": "green",
+   "bg_rgb": [
+    30,
+    90,
+    54
+   ],
+   "cyan_pixels": 0.0153,
+   "navy_pixels": 0.1298
+  },
+  {
+   "name": "6746115438",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0466
+  },
+  {
+   "name": "6747981406",
+   "bg_family": "blue",
+   "bg_rgb": [
+    6,
+    42,
+    150
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6751470980",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6757333240",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    246
+   ],
+   "cyan_pixels": 0.244,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6777714251",
+   "bg_family": "near-black",
+   "bg_rgb": [
+    18,
+    18,
+    30
+   ],
+   "cyan_pixels": 0.0364,
+   "navy_pixels": 0.603
+  },
+  {
+   "name": "6778797222",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    246,
+    246,
+    246
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "6794287611",
+   "bg_family": "navy / deep blue",
+   "bg_rgb": [
+    6,
+    42,
+    66
+   ],
+   "cyan_pixels": 0.2324,
+   "navy_pixels": 0.4729
+  },
+  {
+   "name": "6816670806",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0233,
+   "navy_pixels": 0.1213
+  },
+  {
+   "name": "981959807",
+   "bg_family": "white / light grey",
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  },
+  {
+   "name": "987275635",
+   "bg_family": "grey",
+   "bg_rgb": [
+    186,
+    186,
+    186
+   ],
+   "cyan_pixels": 0.0,
+   "navy_pixels": 0.0
+  }
+ ]
+}

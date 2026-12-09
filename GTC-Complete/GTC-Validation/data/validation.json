@@ -1,0 +1,456 @@
+{
+ "checks": [
+  {
+   "ok": true,
+   "name": "corpus contains 57 distinct competitor icons",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "no duplicate ids in corpus",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "57 PNG files present on disk",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "Google Play assets are full 512x512 store icons",
+   "detail": "{(512, 512)}"
+  },
+  {
+   "ok": true,
+   "name": "App Store assets are full 512x512 store icons",
+   "detail": "{(512, 512)}"
+  },
+  {
+   "ok": true,
+   "name": "Google Play icons carry their CDN source url",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "every Play item has a store title recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "every App Store item has a name recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "measured against 57 marks",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "closest competitor distance >= 0.25 (confusability floor)",
+   "detail": "0.295"
+  },
+  {
+   "ok": true,
+   "name": "median distance >= 0.45 (mark sits far from the category centre)",
+   "detail": "0.542"
+  },
+  {
+   "ok": true,
+   "name": "even the nearest mark differs structurally (dHash >= 0.28)",
+   "detail": "0.328 vs Tank Volume &amp; Level Calculator"
+  },
+  {
+   "ok": true,
+   "name": "fewer than 0.5% of the 1596 competitor-vs-competitor pairs are closer than GTC's nearest neighbour",
+   "detail": "5/1596 pairs (p1=0.355, gtc nearest=0.295)"
+  },
+  {
+   "ok": true,
+   "name": "corpus contains near-duplicate pairs (proves the metric can detect sameness)",
+   "detail": "4"
+  },
+  {
+   "ok": true,
+   "name": "signature computed for all 57 competitor marks",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "the mark is a single continuous piece",
+   "detail": "1"
+  },
+  {
+   "ok": true,
+   "name": "most of the category is built from more pieces than GTC",
+   "detail": "34/57"
+  },
+  {
+   "ok": true,
+   "name": "GTC carries less ink than the median competitor icon",
+   "detail": "24.4% vs median 38.6%"
+  },
+  {
+   "ok": true,
+   "name": "visual mass sits below the waterline (reads as liquid, not as a letter)",
+   "detail": "lower 32.0% vs upper 16.7%"
+  },
+  {
+   "ok": true,
+   "name": "stroke survives 16px rendering (>= 24px of 512 at the thinnest point)",
+   "detail": "44.0px"
+  },
+  {
+   "ok": true,
+   "name": "42 measured cells (7 sizes x 2 variants x 3 degradations)",
+   "detail": "42"
+  },
+  {
+   "ok": true,
+   "name": "every cell stays distinguishable from all 57 marks",
+   "detail": "True"
+  },
+  {
+   "ok": true,
+   "name": "worst case (smallest size + heaviest degradation) still >= 0.25",
+   "detail": "0.306 @ 32px navy/blur"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 256px",
+   "detail": "6/6, min 0.317"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 128px",
+   "detail": "6/6, min 0.315"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 64px",
+   "detail": "6/6, min 0.314"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 48px",
+   "detail": "6/6, min 0.312"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 32px",
+   "detail": "6/6, min 0.306"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 24px",
+   "detail": "6/6, min 0.309"
+  },
+  {
+   "ok": true,
+   "name": "all cells distinct at 16px",
+   "detail": "6/6, min 0.313"
+  },
+  {
+   "ok": true,
+   "name": "no cell is ambiguous (nearest match never ties with the runner-up)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "foreground mark spans 55-60% of the 108dp canvas",
+   "detail": "0.590 (target 0.593)"
+  },
+  {
+   "ok": true,
+   "name": "foreground mark is optically centred",
+   "detail": "cx=0.499 cy=0.499"
+  },
+  {
+   "ok": true,
+   "name": "every ink pixel lies inside the 66dp guaranteed-visible circle",
+   "detail": "max radius 32.30dp of 33dp"
+  },
+  {
+   "ok": true,
+   "name": "mark fully inside the circle launcher mask",
+   "detail": "100.00%"
+  },
+  {
+   "ok": true,
+   "name": "mark fully inside the squircle launcher mask",
+   "detail": "100.00%"
+  },
+  {
+   "ok": true,
+   "name": "mark fully inside the rounded launcher mask",
+   "detail": "100.00%"
+  },
+  {
+   "ok": true,
+   "name": "mark fully inside the square launcher mask",
+   "detail": "100.00%"
+  },
+  {
+   "ok": true,
+   "name": "monochrome layer is pure greyscale (system can re-tint it)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "themed icon keeps mark/background contrast >= 4.5 (light theme)",
+   "detail": "15.23:1"
+  },
+  {
+   "ok": true,
+   "name": "themed icon keeps mark/background contrast >= 4.5 (dark theme)",
+   "detail": "15.72:1"
+  },
+  {
+   "ok": true,
+   "name": "exactly three 1024px appearance entries",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "name": "default + dark + tinted declared",
+   "detail": "{'tinted', 'dark', 'default'}"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024.png is 1024x1024 with no alpha channel (App Store requirement)",
+   "detail": "(1024, 1024) RGB"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024.png carries no PNG transparency chunk",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024-dark.png is 1024x1024 with no alpha channel (App Store requirement)",
+   "detail": "(1024, 1024) RGB"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024-dark.png carries no PNG transparency chunk",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "tinted art keeps its alpha channel (iOS applies the tint)",
+   "detail": "RGBA"
+  },
+  {
+   "ok": true,
+   "name": "tinted art is monochrome (grey), so any system tint maps cleanly",
+   "detail": "mean channel spread 0.00"
+  },
+  {
+   "ok": true,
+   "name": "dark appearance is measurably darker than default",
+   "detail": "80.0 -> 65.6"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024.png: mark fits the 824px central safe circle iOS keeps for icons",
+   "detail": "mark half-width 326px of 412px"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024.png: mark centred before masking",
+   "detail": "(512,512)"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024-dark.png: mark fits the 824px central safe circle iOS keeps for icons",
+   "detail": "mark half-width 326px of 412px"
+  },
+  {
+   "ok": true,
+   "name": "AppIcon-1024-dark.png: mark centred before masking",
+   "detail": "(512,512)"
+  },
+  {
+   "ok": true,
+   "name": "manifest names the brand",
+   "detail": "GTC"
+  },
+  {
+   "ok": true,
+   "name": "manifest declares standalone display",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "android-chrome-192x192.png really is 192x192",
+   "detail": "(192, 192)"
+  },
+  {
+   "ok": true,
+   "name": "manifest size claim for android-chrome-192x192.png is truthful",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "android-chrome-512x512.png really is 512x512",
+   "detail": "(512, 512)"
+  },
+  {
+   "ok": true,
+   "name": "manifest size claim for android-chrome-512x512.png is truthful",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "maskable-512x512.png really is 512x512",
+   "detail": "(512, 512)"
+  },
+  {
+   "ok": true,
+   "name": "manifest size claim for maskable-512x512.png is truthful",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "favicon-48x48.png really is 48x48",
+   "detail": "(48, 48)"
+  },
+  {
+   "ok": true,
+   "name": "manifest size claim for favicon-48x48.png is truthful",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "maskable ink stays inside the 80% safe circle (r=204.8px)",
+   "detail": "r=201.8px"
+  },
+  {
+   "ok": true,
+   "name": "maskable mark centred",
+   "detail": "(256,256)"
+  },
+  {
+   "ok": true,
+   "name": "favicon.ico carries 16/32/48 px frames",
+   "detail": "[16, 32, 48]"
+  },
+  {
+   "ok": true,
+   "name": "white on navy = 14.25:1 (>= 4.5)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "cyan on navy = 5.87:1 (>= 3.0)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "paper on ink = 15.75:1 (>= 4.5)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "deep cyan on paper = 3.15:1 (>= 3.0)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "deep cyan on white = 3.40:1 (>= 3.0)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "navy on paper = 13.22:1 (>= 4.5)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "white elements only touch the cyan pool at the waterline (no glyph sits on cyan)",
+   "detail": "contact ratio 1.3%"
+  },
+  {
+   "ok": true,
+   "name": "gtc_76370582: source recorded",
+   "detail": "https://trademarks.justia.com/763/70/gtc-76370582.html"
+  },
+  {
+   "ok": true,
+   "name": "gtc_85853147: source recorded",
+   "detail": "https://trademarks.justia.com/858/53/gtc-85853147.html"
+  },
+  {
+   "ok": true,
+   "name": "GTC class-42 web-services registration is CANCELLED (sec. 8) -> not a live conflict",
+   "detail": "Cancelled - Section 8 (2009-05-23)"
+  },
+  {
+   "ok": true,
+   "name": "GTC class-9 electronics application was ABANDONED after opposition -> not a live conflict",
+   "detail": "Abandoned - After Inter-Partes Decision (2013-11-18); opposition sustained"
+  },
+  {
+   "ok": true,
+   "name": "zero live GTC marks found in class 9 software / class 42 SaaS",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "GTC is a crowded acronym in the stores, but absent from the tank category",
+   "detail": "8 GTC apps, 0 in category"
+  },
+  {
+   "ok": true,
+   "name": "category prior art recorded: TANK CHECK claimed for tank software in class 9",
+   "detail": "77035539"
+  },
+  {
+   "ok": true,
+   "name": "category prior-art source recorded",
+   "detail": "https://trademarks.justia.com/search?q=tankcheck"
+  },
+  {
+   "ok": true,
+   "name": "un-covered jurisdictions are listed in the record (no silent over-claim)",
+   "detail": "4"
+  },
+  {
+   "ok": true,
+   "name": "palette profiled across 57 marks",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "fewer than 20% of competitors pair a blue ground with a cyan accent",
+   "detail": "10.5% (6/57)"
+  },
+  {
+   "ok": true,
+   "name": "denominator is the full corpus",
+   "detail": "57"
+  },
+  {
+   "ok": true,
+   "name": "zip file list identical to the shipped folder",
+   "detail": "95 files"
+  },
+  {
+   "ok": true,
+   "name": "every data file inside the zip is byte-identical to the folder",
+   "detail": "94 files hashed (checks.txt excluded: it is the post-zip report)"
+  },
+  {
+   "ok": true,
+   "name": "shipped checks.txt reports zero failures",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "FACTS.json file count matches disk",
+   "detail": "95 = 95"
+  }
+ ],
+ "failures": 0,
+ "total": 90
+}

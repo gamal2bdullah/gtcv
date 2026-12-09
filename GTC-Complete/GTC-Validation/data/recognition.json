@@ -1,0 +1,478 @@
+{
+ "summary": {
+  "note": "Machine identifiability measurement, not a human recognition test.",
+  "corpus_size": 57,
+  "threshold_confusable": 0.15,
+  "per_size": {
+   "256": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3167
+   },
+   "128": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3154
+   },
+   "64": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3142
+   },
+   "48": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3117
+   },
+   "32": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3063
+   },
+   "24": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.3092
+   },
+   "16": {
+    "n": 6,
+    "distinct": 6,
+    "min_dist": 0.313
+   }
+  },
+  "worst_case": {
+   "size": 32,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3063,
+   "runner_up_distance": 0.4545,
+   "margin": 0.1482,
+   "distinct": true
+  },
+  "all_distinct": true,
+  "rows": 42
+ },
+ "rows": [
+  {
+   "size": 256,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3174,
+   "runner_up_distance": 0.4702,
+   "margin": 0.1528,
+   "distinct": true
+  },
+  {
+   "size": 256,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3245,
+   "runner_up_distance": 0.4597,
+   "margin": 0.1352,
+   "distinct": true
+  },
+  {
+   "size": 256,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3167,
+   "runner_up_distance": 0.4674,
+   "margin": 0.1507,
+   "distinct": true
+  },
+  {
+   "size": 256,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3388,
+   "runner_up_distance": 0.3504,
+   "margin": 0.0117,
+   "distinct": true
+  },
+  {
+   "size": 256,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3346,
+   "runner_up_distance": 0.3519,
+   "margin": 0.0173,
+   "distinct": true
+  },
+  {
+   "size": 256,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3436,
+   "runner_up_distance": 0.3515,
+   "margin": 0.0079,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3195,
+   "runner_up_distance": 0.4674,
+   "margin": 0.1479,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3154,
+   "runner_up_distance": 0.4574,
+   "margin": 0.142,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3294,
+   "runner_up_distance": 0.4524,
+   "margin": 0.123,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3346,
+   "runner_up_distance": 0.3521,
+   "margin": 0.0174,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3306,
+   "runner_up_distance": 0.3513,
+   "margin": 0.0206,
+   "distinct": true
+  },
+  {
+   "size": 128,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3577,
+   "runner_up_distance": 0.3623,
+   "margin": 0.0046,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3341,
+   "runner_up_distance": 0.4644,
+   "margin": 0.1303,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3142,
+   "runner_up_distance": 0.4446,
+   "margin": 0.1304,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3691,
+   "runner_up_distance": 0.4397,
+   "margin": 0.0705,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3359,
+   "runner_up_distance": 0.3422,
+   "margin": 0.0064,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3368,
+   "runner_up_distance": 0.3436,
+   "margin": 0.0068,
+   "distinct": true
+  },
+  {
+   "size": 64,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3567,
+   "runner_up_distance": 0.3633,
+   "margin": 0.0066,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3415,
+   "runner_up_distance": 0.4557,
+   "margin": 0.1142,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3117,
+   "runner_up_distance": 0.4414,
+   "margin": 0.1297,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3697,
+   "runner_up_distance": 0.4317,
+   "margin": 0.0621,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3249,
+   "runner_up_distance": 0.3454,
+   "margin": 0.0206,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3226,
+   "runner_up_distance": 0.3456,
+   "margin": 0.023,
+   "distinct": true
+  },
+  {
+   "size": 48,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3326,
+   "runner_up_distance": 0.3549,
+   "margin": 0.0223,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.335,
+   "runner_up_distance": 0.463,
+   "margin": 0.128,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3063,
+   "runner_up_distance": 0.4545,
+   "margin": 0.1482,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.4336,
+   "runner_up_distance": 0.4562,
+   "margin": 0.0225,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3204,
+   "runner_up_distance": 0.3341,
+   "margin": 0.0137,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3107,
+   "runner_up_distance": 0.3274,
+   "margin": 0.0167,
+   "distinct": true
+  },
+  {
+   "size": 32,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3686,
+   "runner_up_distance": 0.3977,
+   "margin": 0.0292,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3144,
+   "runner_up_distance": 0.4489,
+   "margin": 0.1346,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3155,
+   "runner_up_distance": 0.4368,
+   "margin": 0.1213,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.4237,
+   "runner_up_distance": 0.4285,
+   "margin": 0.0049,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3119,
+   "runner_up_distance": 0.3218,
+   "margin": 0.0099,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3092,
+   "runner_up_distance": 0.3276,
+   "margin": 0.0184,
+   "distinct": true
+  },
+  {
+   "size": 24,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume Calculator",
+   "distance_to_nearest": 0.3656,
+   "runner_up_distance": 0.3688,
+   "margin": 0.0032,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "navy",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3371,
+   "runner_up_distance": 0.4613,
+   "margin": 0.1241,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "navy",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.3247,
+   "runner_up_distance": 0.4397,
+   "margin": 0.115,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "navy",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank Volume &amp; Level Calculator",
+   "distance_to_nearest": 0.4375,
+   "runner_up_distance": 0.4397,
+   "margin": 0.0023,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "mono",
+   "degradation": "clean",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.3171,
+   "runner_up_distance": 0.3407,
+   "margin": 0.0236,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "mono",
+   "degradation": "blur",
+   "nearest_competitor": "Tank Gauge Fuel1",
+   "distance_to_nearest": 0.313,
+   "runner_up_distance": 0.32,
+   "margin": 0.007,
+   "distinct": true
+  },
+  {
+   "size": 16,
+   "variant": "mono",
+   "degradation": "jpeg",
+   "nearest_competitor": "Tank_Level",
+   "distance_to_nearest": 0.3924,
+   "runner_up_distance": 0.3972,
+   "margin": 0.0047,
+   "distinct": true
+  }
+ ]
+}

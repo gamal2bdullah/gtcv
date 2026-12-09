@@ -1,0 +1,112 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>GTC · تقرير التحقق الآلي</title><style>
+:root{--navy:#0F2A52;--cyan:#06B6D4;--paper:#F2F7FB;--ink:#0A1D33;--line:#DCE5EF;--mid:#5A6B82}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}
+.wrap{max-width:1000px;margin:0 auto;padding:26px 20px 60px}
+header{background:var(--navy);color:#fff;border-radius:18px;padding:26px 28px}
+header h1{margin:0 0 6px;font-size:22px} header p{margin:0;opacity:.85;font-size:14px}
+.badge{display:inline-block;margin-top:14px;background:rgba(6,182,212,.18);border:1px solid var(--cyan);
+color:#CFF3FF;border-radius:999px;padding:4px 14px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;
+overflow:hidden;font-size:13.5px;margin-top:20px}
+th,td{padding:9px 12px;text-align:start;border-bottom:1px solid var(--line)}
+th{background:#E9F1F9;color:var(--navy);font-size:12.5px}
+td.d{color:var(--mid);font-family:ui-monospace,monospace;font-size:11.5px;direction:ltr}
+.ok{color:#0E7C4A;font-weight:bold} .bad{color:#B42318;font-weight:bold}
+footer{margin-top:26px;color:var(--mid);font-size:12.5px}
+</style></head><body><div class="wrap"><header>
+<h1>GTC · تقرير التحقق الآلي</h1>
+<p>كل سطر أدناه فحص حقيقي على بايتات الملفات المشحونة، لا وصف.</p>
+<span class="badge">0 فشل · 90 فحصاً · 2026-12-08</span>
+</header><table><tr><th>النتيجة</th><th>الفحص</th><th>التفصيل</th></tr>
+<tr><td class="ok">PASS</td><td>corpus contains 57 distinct competitor icons</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>no duplicate ids in corpus</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>57 PNG files present on disk</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>Google Play assets are full 512x512 store icons</td><td class="d">{(512, 512)}</td></tr>
+<tr><td class="ok">PASS</td><td>App Store assets are full 512x512 store icons</td><td class="d">{(512, 512)}</td></tr>
+<tr><td class="ok">PASS</td><td>Google Play icons carry their CDN source url</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>every Play item has a store title recorded</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>every App Store item has a name recorded</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>measured against 57 marks</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>closest competitor distance &gt;= 0.25 (confusability floor)</td><td class="d">0.295</td></tr>
+<tr><td class="ok">PASS</td><td>median distance &gt;= 0.45 (mark sits far from the category centre)</td><td class="d">0.542</td></tr>
+<tr><td class="ok">PASS</td><td>even the nearest mark differs structurally (dHash &gt;= 0.28)</td><td class="d">0.328 vs Tank Volume &amp;amp; Level Calculator</td></tr>
+<tr><td class="ok">PASS</td><td>fewer than 0.5% of the 1596 competitor-vs-competitor pairs are closer than GTC's nearest neighbour</td><td class="d">5/1596 pairs (p1=0.355, gtc nearest=0.295)</td></tr>
+<tr><td class="ok">PASS</td><td>corpus contains near-duplicate pairs (proves the metric can detect sameness)</td><td class="d">4</td></tr>
+<tr><td class="ok">PASS</td><td>signature computed for all 57 competitor marks</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>the mark is a single continuous piece</td><td class="d">1</td></tr>
+<tr><td class="ok">PASS</td><td>most of the category is built from more pieces than GTC</td><td class="d">34/57</td></tr>
+<tr><td class="ok">PASS</td><td>GTC carries less ink than the median competitor icon</td><td class="d">24.4% vs median 38.6%</td></tr>
+<tr><td class="ok">PASS</td><td>visual mass sits below the waterline (reads as liquid, not as a letter)</td><td class="d">lower 32.0% vs upper 16.7%</td></tr>
+<tr><td class="ok">PASS</td><td>stroke survives 16px rendering (&gt;= 24px of 512 at the thinnest point)</td><td class="d">44.0px</td></tr>
+<tr><td class="ok">PASS</td><td>42 measured cells (7 sizes x 2 variants x 3 degradations)</td><td class="d">42</td></tr>
+<tr><td class="ok">PASS</td><td>every cell stays distinguishable from all 57 marks</td><td class="d">True</td></tr>
+<tr><td class="ok">PASS</td><td>worst case (smallest size + heaviest degradation) still &gt;= 0.25</td><td class="d">0.306 @ 32px navy/blur</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 256px</td><td class="d">6/6, min 0.317</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 128px</td><td class="d">6/6, min 0.315</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 64px</td><td class="d">6/6, min 0.314</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 48px</td><td class="d">6/6, min 0.312</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 32px</td><td class="d">6/6, min 0.306</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 24px</td><td class="d">6/6, min 0.309</td></tr>
+<tr><td class="ok">PASS</td><td>all cells distinct at 16px</td><td class="d">6/6, min 0.313</td></tr>
+<tr><td class="ok">PASS</td><td>no cell is ambiguous (nearest match never ties with the runner-up)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>foreground mark spans 55-60% of the 108dp canvas</td><td class="d">0.590 (target 0.593)</td></tr>
+<tr><td class="ok">PASS</td><td>foreground mark is optically centred</td><td class="d">cx=0.499 cy=0.499</td></tr>
+<tr><td class="ok">PASS</td><td>every ink pixel lies inside the 66dp guaranteed-visible circle</td><td class="d">max radius 32.30dp of 33dp</td></tr>
+<tr><td class="ok">PASS</td><td>mark fully inside the circle launcher mask</td><td class="d">100.00%</td></tr>
+<tr><td class="ok">PASS</td><td>mark fully inside the squircle launcher mask</td><td class="d">100.00%</td></tr>
+<tr><td class="ok">PASS</td><td>mark fully inside the rounded launcher mask</td><td class="d">100.00%</td></tr>
+<tr><td class="ok">PASS</td><td>mark fully inside the square launcher mask</td><td class="d">100.00%</td></tr>
+<tr><td class="ok">PASS</td><td>monochrome layer is pure greyscale (system can re-tint it)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>themed icon keeps mark/background contrast &gt;= 4.5 (light theme)</td><td class="d">15.23:1</td></tr>
+<tr><td class="ok">PASS</td><td>themed icon keeps mark/background contrast &gt;= 4.5 (dark theme)</td><td class="d">15.72:1</td></tr>
+<tr><td class="ok">PASS</td><td>exactly three 1024px appearance entries</td><td class="d">3</td></tr>
+<tr><td class="ok">PASS</td><td>default + dark + tinted declared</td><td class="d">{'tinted', 'dark', 'default'}</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024.png is 1024x1024 with no alpha channel (App Store requirement)</td><td class="d">(1024, 1024) RGB</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024.png carries no PNG transparency chunk</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024-dark.png is 1024x1024 with no alpha channel (App Store requirement)</td><td class="d">(1024, 1024) RGB</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024-dark.png carries no PNG transparency chunk</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>tinted art keeps its alpha channel (iOS applies the tint)</td><td class="d">RGBA</td></tr>
+<tr><td class="ok">PASS</td><td>tinted art is monochrome (grey), so any system tint maps cleanly</td><td class="d">mean channel spread 0.00</td></tr>
+<tr><td class="ok">PASS</td><td>dark appearance is measurably darker than default</td><td class="d">80.0 -&gt; 65.6</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024.png: mark fits the 824px central safe circle iOS keeps for icons</td><td class="d">mark half-width 326px of 412px</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024.png: mark centred before masking</td><td class="d">(512,512)</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024-dark.png: mark fits the 824px central safe circle iOS keeps for icons</td><td class="d">mark half-width 326px of 412px</td></tr>
+<tr><td class="ok">PASS</td><td>AppIcon-1024-dark.png: mark centred before masking</td><td class="d">(512,512)</td></tr>
+<tr><td class="ok">PASS</td><td>manifest names the brand</td><td class="d">GTC</td></tr>
+<tr><td class="ok">PASS</td><td>manifest declares standalone display</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>android-chrome-192x192.png really is 192x192</td><td class="d">(192, 192)</td></tr>
+<tr><td class="ok">PASS</td><td>manifest size claim for android-chrome-192x192.png is truthful</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>android-chrome-512x512.png really is 512x512</td><td class="d">(512, 512)</td></tr>
+<tr><td class="ok">PASS</td><td>manifest size claim for android-chrome-512x512.png is truthful</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>maskable-512x512.png really is 512x512</td><td class="d">(512, 512)</td></tr>
+<tr><td class="ok">PASS</td><td>manifest size claim for maskable-512x512.png is truthful</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>favicon-48x48.png really is 48x48</td><td class="d">(48, 48)</td></tr>
+<tr><td class="ok">PASS</td><td>manifest size claim for favicon-48x48.png is truthful</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>maskable ink stays inside the 80% safe circle (r=204.8px)</td><td class="d">r=201.8px</td></tr>
+<tr><td class="ok">PASS</td><td>maskable mark centred</td><td class="d">(256,256)</td></tr>
+<tr><td class="ok">PASS</td><td>favicon.ico carries 16/32/48 px frames</td><td class="d">[16, 32, 48]</td></tr>
+<tr><td class="ok">PASS</td><td>white on navy = 14.25:1 (&gt;= 4.5)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>cyan on navy = 5.87:1 (&gt;= 3.0)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>paper on ink = 15.75:1 (&gt;= 4.5)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>deep cyan on paper = 3.15:1 (&gt;= 3.0)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>deep cyan on white = 3.40:1 (&gt;= 3.0)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>navy on paper = 13.22:1 (&gt;= 4.5)</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>white elements only touch the cyan pool at the waterline (no glyph sits on cyan)</td><td class="d">contact ratio 1.3%</td></tr>
+<tr><td class="ok">PASS</td><td>gtc_76370582: source recorded</td><td class="d">https://trademarks.justia.com/763/70/gtc-76370582.html</td></tr>
+<tr><td class="ok">PASS</td><td>gtc_85853147: source recorded</td><td class="d">https://trademarks.justia.com/858/53/gtc-85853147.html</td></tr>
+<tr><td class="ok">PASS</td><td>GTC class-42 web-services registration is CANCELLED (sec. 8) -&gt; not a live conflict</td><td class="d">Cancelled - Section 8 (2009-05-23)</td></tr>
+<tr><td class="ok">PASS</td><td>GTC class-9 electronics application was ABANDONED after opposition -&gt; not a live conflict</td><td class="d">Abandoned - After Inter-Partes Decision (2013-11-18); opposition sustained</td></tr>
+<tr><td class="ok">PASS</td><td>zero live GTC marks found in class 9 software / class 42 SaaS</td><td class="d">0</td></tr>
+<tr><td class="ok">PASS</td><td>GTC is a crowded acronym in the stores, but absent from the tank category</td><td class="d">8 GTC apps, 0 in category</td></tr>
+<tr><td class="ok">PASS</td><td>category prior art recorded: TANK CHECK claimed for tank software in class 9</td><td class="d">77035539</td></tr>
+<tr><td class="ok">PASS</td><td>category prior-art source recorded</td><td class="d">https://trademarks.justia.com/search?q=tankcheck</td></tr>
+<tr><td class="ok">PASS</td><td>un-covered jurisdictions are listed in the record (no silent over-claim)</td><td class="d">4</td></tr>
+<tr><td class="ok">PASS</td><td>palette profiled across 57 marks</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>fewer than 20% of competitors pair a blue ground with a cyan accent</td><td class="d">10.5% (6/57)</td></tr>
+<tr><td class="ok">PASS</td><td>denominator is the full corpus</td><td class="d">57</td></tr>
+<tr><td class="ok">PASS</td><td>zip file list identical to the shipped folder</td><td class="d">95 files</td></tr>
+<tr><td class="ok">PASS</td><td>every data file inside the zip is byte-identical to the folder</td><td class="d">94 files hashed (checks.txt excluded: it is the post-zip report)</td></tr>
+<tr><td class="ok">PASS</td><td>shipped checks.txt reports zero failures</td><td class="d"></td></tr>
+<tr><td class="ok">PASS</td><td>FACTS.json file count matches disk</td><td class="d">95 = 95</td></tr>
+</table><footer>يُعاد توليد هذا التقرير بأمر <code>python3 GTC-Validation/tools/validation.py</code>.</footer></div></body></html>

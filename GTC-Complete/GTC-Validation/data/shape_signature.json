@@ -1,0 +1,613 @@
+{
+ "gtc": {
+  "name": "GTC (ours)",
+  "src": "brand",
+  "coverage": 0.2437,
+  "stroke_px": 44.0,
+  "components": 1,
+  "holes": 0,
+  "midfill": 0.3202,
+  "topfill": 0.1671
+ },
+ "corpus": {
+  "n": 57,
+  "stroke_px": {
+   "median": 48.0,
+   "p90": 97.3,
+   "max": 212.0
+  },
+  "coverage": {
+   "median": 0.386,
+   "p90": 0.679,
+   "max": 0.9048
+  },
+  "components": {
+   "median": 2,
+   "max": 12
+  },
+  "icons_with_more_components_than_gtc": 34,
+  "icons_with_thinner_stroke_than_gtc": 27
+ },
+ "rows": [
+  {
+   "name": "GTC (ours)",
+   "src": "brand",
+   "coverage": 0.2437,
+   "stroke_px": 44.0,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.3202,
+   "topfill": 0.1671
+  },
+  {
+   "name": "app.tankvolumecalculator",
+   "src": "Google Play",
+   "coverage": 0.6018,
+   "stroke_px": 32.0,
+   "components": 3,
+   "holes": 1,
+   "midfill": 0.5306,
+   "topfill": 0.673
+  },
+  {
+   "name": "ca.energeticcode.tankcalculator",
+   "src": "Google Play",
+   "coverage": 0.3791,
+   "stroke_px": 34.0,
+   "components": 3,
+   "holes": 5,
+   "midfill": 0.3619,
+   "topfill": 0.3963
+  },
+  {
+   "name": "com.alcordo.aquariumvolumecalculator",
+   "src": "Google Play",
+   "coverage": 0.6567,
+   "stroke_px": 212.0,
+   "components": 4,
+   "holes": 0,
+   "midfill": 0.6485,
+   "topfill": 0.6649
+  },
+  {
+   "name": "com.barchinet.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.6685,
+   "stroke_px": 67.9,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.781,
+   "topfill": 0.556
+  },
+  {
+   "name": "com.binaryandbricks.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.6042,
+   "stroke_px": 116.0,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.6457,
+   "topfill": 0.5628
+  },
+  {
+   "name": "com.calculatorio.cylinder_volume",
+   "src": "Google Play",
+   "coverage": 0.1433,
+   "stroke_px": 60.8,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.1426,
+   "topfill": 0.144
+  },
+  {
+   "name": "com.calculatorio.tank_volume",
+   "src": "Google Play",
+   "coverage": 0.1018,
+   "stroke_px": 19.7,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.1245,
+   "topfill": 0.0792
+  },
+  {
+   "name": "com.hilti.mobile.volcalc",
+   "src": "Google Play",
+   "coverage": 0.4323,
+   "stroke_px": 33.9,
+   "components": 2,
+   "holes": 4,
+   "midfill": 0.4335,
+   "topfill": 0.4312
+  },
+  {
+   "name": "com.itech.tankcalculator",
+   "src": "Google Play",
+   "coverage": 0.5759,
+   "stroke_px": 76.9,
+   "components": 1,
+   "holes": 1,
+   "midfill": 0.6522,
+   "topfill": 0.4996
+  },
+  {
+   "name": "com.philipm.tank_calculator",
+   "src": "Google Play",
+   "coverage": 0.1333,
+   "stroke_px": 10.0,
+   "components": 5,
+   "holes": 0,
+   "midfill": 0.1215,
+   "topfill": 0.1451
+  },
+  {
+   "name": "com.pixelsdo.tankvolumecalculator",
+   "src": "Google Play",
+   "coverage": 0.3089,
+   "stroke_px": 48.4,
+   "components": 5,
+   "holes": 2,
+   "midfill": 0.2382,
+   "topfill": 0.3796
+  },
+  {
+   "name": "com.pixelsdo.tankvolumecalculatorpro",
+   "src": "Google Play",
+   "coverage": 0.2828,
+   "stroke_px": 56.6,
+   "components": 4,
+   "holes": 3,
+   "midfill": 0.2436,
+   "topfill": 0.322
+  },
+  {
+   "name": "com.regaltanks.tankcalculator",
+   "src": "Google Play",
+   "coverage": 0.5646,
+   "stroke_px": 60.0,
+   "components": 6,
+   "holes": 0,
+   "midfill": 0.9674,
+   "topfill": 0.1619
+  },
+  {
+   "name": "com.sanca.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.4011,
+   "stroke_px": 54.6,
+   "components": 1,
+   "holes": 3,
+   "midfill": 0.2163,
+   "topfill": 0.5858
+  },
+  {
+   "name": "com.sklabs.tankvolumecalc",
+   "src": "Google Play",
+   "coverage": 0.2579,
+   "stroke_px": 25.6,
+   "components": 2,
+   "holes": 5,
+   "midfill": 0.2721,
+   "topfill": 0.2438
+  },
+  {
+   "name": "com.sumitindia.sumit_calculator",
+   "src": "Google Play",
+   "coverage": 0.2992,
+   "stroke_px": 40.0,
+   "components": 4,
+   "holes": 0,
+   "midfill": 0.3178,
+   "topfill": 0.2806
+  },
+  {
+   "name": "com.tankvolumecalculator.aquariumwatervolumecalculator",
+   "src": "Google Play",
+   "coverage": 0.3931,
+   "stroke_px": 70.0,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.4271,
+   "topfill": 0.3592
+  },
+  {
+   "name": "com.trelleborg.tss.avc",
+   "src": "Google Play",
+   "coverage": 0.2181,
+   "stroke_px": 14.0,
+   "components": 7,
+   "holes": 2,
+   "midfill": 0.2926,
+   "topfill": 0.1437
+  },
+  {
+   "name": "com.trickuweb.tankcalculator",
+   "src": "Google Play",
+   "coverage": 0.6082,
+   "stroke_px": 56.0,
+   "components": 4,
+   "holes": 0,
+   "midfill": 0.9213,
+   "topfill": 0.295
+  },
+  {
+   "name": "com.v.s.Volume_tanks",
+   "src": "Google Play",
+   "coverage": 0.4815,
+   "stroke_px": 102.3,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.4057,
+   "topfill": 0.5573
+  },
+  {
+   "name": "com.v.s.Volume_tanks_f",
+   "src": "Google Play",
+   "coverage": 0.4815,
+   "stroke_px": 102.3,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.4057,
+   "topfill": 0.5573
+  },
+  {
+   "name": "com.volumecals",
+   "src": "Google Play",
+   "coverage": 0.9048,
+   "stroke_px": 70.7,
+   "components": 4,
+   "holes": 1,
+   "midfill": 0.8827,
+   "topfill": 0.9268
+  },
+  {
+   "name": "com.whooshxd.behalterinhalt",
+   "src": "Google Play",
+   "coverage": 0.8968,
+   "stroke_px": 55.6,
+   "components": 5,
+   "holes": 11,
+   "midfill": 0.8741,
+   "topfill": 0.9194
+  },
+  {
+   "name": "com.zaptrapp.fueldensityandvolumecalculator",
+   "src": "Google Play",
+   "coverage": 0.5799,
+   "stroke_px": 143.2,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.7534,
+   "topfill": 0.4064
+  },
+  {
+   "name": "lar.capv.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.386,
+   "stroke_px": 48.0,
+   "components": 5,
+   "holes": 1,
+   "midfill": 0.3799,
+   "topfill": 0.3921
+  },
+  {
+   "name": "ltd.tcool.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.1374,
+   "stroke_px": 32.0,
+   "components": 1,
+   "holes": 3,
+   "midfill": 0.1699,
+   "topfill": 0.1048
+  },
+  {
+   "name": "ru.knnv.cisterna",
+   "src": "Google Play",
+   "coverage": 0.2525,
+   "stroke_px": 60.0,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.277,
+   "topfill": 0.228
+  },
+  {
+   "name": "ru.sotnikov.tankvolume",
+   "src": "Google Play",
+   "coverage": 0.4396,
+   "stroke_px": 54.0,
+   "components": 4,
+   "holes": 0,
+   "midfill": 0.5209,
+   "topfill": 0.3583
+  },
+  {
+   "name": "ru.sotnikov.tankvolumepay",
+   "src": "Google Play",
+   "coverage": 0.455,
+   "stroke_px": 108.0,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.3967,
+   "topfill": 0.5133
+  },
+  {
+   "name": "tank.volume.calculator",
+   "src": "Google Play",
+   "coverage": 0.6943,
+   "stroke_px": 63.2,
+   "components": 2,
+   "holes": 0,
+   "midfill": 0.3994,
+   "topfill": 0.9893
+  },
+  {
+   "name": "1358245539",
+   "src": "App Store",
+   "coverage": 0.5293,
+   "stroke_px": 14.6,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.5236,
+   "topfill": 0.535
+  },
+  {
+   "name": "1381515840",
+   "src": "App Store",
+   "coverage": 0.1797,
+   "stroke_px": 8.2,
+   "components": 6,
+   "holes": 0,
+   "midfill": 0.2177,
+   "topfill": 0.1416
+  },
+  {
+   "name": "1438564235",
+   "src": "App Store",
+   "coverage": 0.1395,
+   "stroke_px": 8.5,
+   "components": 12,
+   "holes": 0,
+   "midfill": 0.1164,
+   "topfill": 0.1625
+  },
+  {
+   "name": "1446310729",
+   "src": "App Store",
+   "coverage": 0.3264,
+   "stroke_px": 30.5,
+   "components": 2,
+   "holes": 2,
+   "midfill": 0.4462,
+   "topfill": 0.2067
+  },
+  {
+   "name": "1527507937",
+   "src": "App Store",
+   "coverage": 0.5136,
+   "stroke_px": 47.2,
+   "components": 5,
+   "holes": 0,
+   "midfill": 0.5082,
+   "topfill": 0.519
+  },
+  {
+   "name": "1600221089",
+   "src": "App Store",
+   "coverage": 0.2708,
+   "stroke_px": 56.5,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.3738,
+   "topfill": 0.1679
+  },
+  {
+   "name": "1606666157",
+   "src": "App Store",
+   "coverage": 0.5968,
+   "stroke_px": 69.0,
+   "components": 2,
+   "holes": 1,
+   "midfill": 0.3771,
+   "topfill": 0.8165
+  },
+  {
+   "name": "432881871",
+   "src": "App Store",
+   "coverage": 0.8698,
+   "stroke_px": 55.5,
+   "components": 1,
+   "holes": 13,
+   "midfill": 0.8426,
+   "topfill": 0.8971
+  },
+  {
+   "name": "6449375033",
+   "src": "App Store",
+   "coverage": 0.4453,
+   "stroke_px": 34.9,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.617,
+   "topfill": 0.2737
+  },
+  {
+   "name": "6466607919",
+   "src": "App Store",
+   "coverage": 0.1496,
+   "stroke_px": 15.6,
+   "components": 6,
+   "holes": 0,
+   "midfill": 0.1232,
+   "topfill": 0.1761
+  },
+  {
+   "name": "6502288095",
+   "src": "App Store",
+   "coverage": 0.2858,
+   "stroke_px": 12.0,
+   "components": 6,
+   "holes": 5,
+   "midfill": 0.2821,
+   "topfill": 0.2894
+  },
+  {
+   "name": "6547868048",
+   "src": "App Store",
+   "coverage": 0.2093,
+   "stroke_px": 38.0,
+   "components": 2,
+   "holes": 0,
+   "midfill": 0.2448,
+   "topfill": 0.1738
+  },
+  {
+   "name": "6636179912",
+   "src": "App Store",
+   "coverage": 0.2631,
+   "stroke_px": 15.2,
+   "components": 7,
+   "holes": 4,
+   "midfill": 0.3561,
+   "topfill": 0.17
+  },
+  {
+   "name": "6733244455",
+   "src": "App Store",
+   "coverage": 0.1704,
+   "stroke_px": 8.0,
+   "components": 9,
+   "holes": 1,
+   "midfill": 0.1491,
+   "topfill": 0.1918
+  },
+  {
+   "name": "6740401902",
+   "src": "App Store",
+   "coverage": 0.799,
+   "stroke_px": 50.2,
+   "components": 2,
+   "holes": 0,
+   "midfill": 0.6031,
+   "topfill": 0.9948
+  },
+  {
+   "name": "6740408096",
+   "src": "App Store",
+   "coverage": 0.2722,
+   "stroke_px": 14.1,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.2761,
+   "topfill": 0.2684
+  },
+  {
+   "name": "6740514231",
+   "src": "App Store",
+   "coverage": 0.8267,
+   "stroke_px": 55.0,
+   "components": 1,
+   "holes": 1,
+   "midfill": 0.6654,
+   "topfill": 0.988
+  },
+  {
+   "name": "6746115438",
+   "src": "App Store",
+   "coverage": 0.2303,
+   "stroke_px": 6.0,
+   "components": 11,
+   "holes": 5,
+   "midfill": 0.2607,
+   "topfill": 0.1999
+  },
+  {
+   "name": "6747981406",
+   "src": "App Store",
+   "coverage": 0.1355,
+   "stroke_px": 24.0,
+   "components": 1,
+   "holes": 2,
+   "midfill": 0.1864,
+   "topfill": 0.0845
+  },
+  {
+   "name": "6751470980",
+   "src": "App Store",
+   "coverage": 0.1929,
+   "stroke_px": 12.0,
+   "components": 1,
+   "holes": 4,
+   "midfill": 0.2473,
+   "topfill": 0.1385
+  },
+  {
+   "name": "6757333240",
+   "src": "App Store",
+   "coverage": 0.2518,
+   "stroke_px": 48.0,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.3422,
+   "topfill": 0.1613
+  },
+  {
+   "name": "6777714251",
+   "src": "App Store",
+   "coverage": 0.3756,
+   "stroke_px": 33.0,
+   "components": 4,
+   "holes": 1,
+   "midfill": 0.3427,
+   "topfill": 0.4085
+  },
+  {
+   "name": "6778797222",
+   "src": "App Store",
+   "coverage": 0.4491,
+   "stroke_px": 14.1,
+   "components": 7,
+   "holes": 6,
+   "midfill": 0.5865,
+   "topfill": 0.3118
+  },
+  {
+   "name": "6794287611",
+   "src": "App Store",
+   "coverage": 0.5939,
+   "stroke_px": 94.0,
+   "components": 2,
+   "holes": 0,
+   "midfill": 0.607,
+   "topfill": 0.5808
+  },
+  {
+   "name": "6816670806",
+   "src": "App Store",
+   "coverage": 0.3564,
+   "stroke_px": 10.2,
+   "components": 3,
+   "holes": 11,
+   "midfill": 0.4291,
+   "topfill": 0.2838
+  },
+  {
+   "name": "981959807",
+   "src": "App Store",
+   "coverage": 0.1943,
+   "stroke_px": 16.0,
+   "components": 6,
+   "holes": 1,
+   "midfill": 0.2278,
+   "topfill": 0.1608
+  },
+  {
+   "name": "987275635",
+   "src": "App Store",
+   "coverage": 0.3884,
+   "stroke_px": 91.4,
+   "components": 1,
+   "holes": 0,
+   "midfill": 0.4089,
+   "topfill": 0.3679
+  }
+ ]
+}
