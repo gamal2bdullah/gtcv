@@ -1,0 +1,152 @@
+{
+ "com.pixelsdo.tankvolumecalculator": {
+  "title": "Tank Volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/txRA5Bv2ot1LMU_QwX344kMwoNW1tvumaXhMGEwv33P2gnZ8fYfYXwjPtl9Ola6bnTPQtyQFczDpjviHP4a2dw=s0-br30",
+  "file": "validation/corpus/play/com.pixelsdo.tankvolumecalculator.png"
+ },
+ "ru.sotnikov.tankvolume": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/WsO4NVANbyWebvEbY5mMLcu9WFjc4H_FT_vPH2ta_eZhtQJyXoCMoHrv1y3YIY9R0e-35Ij9VYdKPPOhiq6BOQ=s0-br30",
+  "file": "validation/corpus/play/ru.sotnikov.tankvolume.png"
+ },
+ "app.tankvolumecalculator": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/ytYAh5IS6R9NxmSzdEc1Y7sM1r294gA42ICsJievKG4Bw-1Pe3iCMA5WZ7p5VmywRGm8dMq_yzhSFJykKc4J11E=s0-br30",
+  "file": "validation/corpus/play/app.tankvolumecalculator.png"
+ },
+ "com.philipm.tank_calculator": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/h1evbT9WHxcx_HRvyxB_5rPqzShuc8ggPRyV-SsslrZ6VBZLUVLFEO8SarB3ZAtz3hkbn9H32Aie3kH2kAOz1UA=s0-br30",
+  "file": "validation/corpus/play/com.philipm.tank_calculator.png"
+ },
+ "com.itech.tankcalculator": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/93_-pbl-2ONORV1r58uRC_KbxiKwuo3CrLph50aPu3jV_T5bg21zDrZfvo0bP6Kc0lgCU_id1eWWcgHIGkNSSP4=s0-br30",
+  "file": "validation/corpus/play/com.itech.tankcalculator.png"
+ },
+ "com.calculatorio.tank_volume": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/Qj28lukCq7XubioeGcN_ywHfU9r4rFffPy8y69bgGe7kZlVVDc1tKxuUF6qpDylxm5faqLocw851pAW-DwEmMww=s0-br30",
+  "file": "validation/corpus/play/com.calculatorio.tank_volume.png"
+ },
+ "com.binaryandbricks.tankvolume": {
+  "title": "Tank Volume Calculator A1 Pro - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/fns83ORCGtevElTmrs13MG-1-GD6altS6WHVc1PbaYoqCcqKTuYWkTgwT91XQ7picdQcFvCaEEEQU3psnomp9fA=s0-br30",
+  "file": "validation/corpus/play/com.binaryandbricks.tankvolume.png"
+ },
+ "com.tankvolumecalculator.aquariumwatervolumecalculator": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/8IcZ3r5cHZG-R-ATkfR4b88XhIti1Fx910q4Bp2IEme-ZOHsubuUaM4Nq6OFCkZdxJnXo86KsvUYQNhWPtQ0AQ=s0-br30",
+  "file": "validation/corpus/play/com.tankvolumecalculator.aquariumwatervolumecalculator.png"
+ },
+ "tank.volume.calculator": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/m-SrokJ9wHI-eMTE73B5rAaKMGzdWMeh6pqBeWyZaUKsBCJgBUFHoL-PYo3850HVxUiOvxZCoXCHJnFWhybQ=s0-br30",
+  "file": "validation/corpus/play/tank.volume.calculator.png"
+ },
+ "ltd.tcool.tankvolume": {
+  "title": "Tank Volume &amp; Level Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/vXurAwu0_gCvpHlqJ1sjL_zNlxEQhp40UJMy1xHhdYZxQZbYbS07S-ZWgIsIeRacR1Fc-uMc8klz8df-qSaVcw=s0-br30",
+  "file": "validation/corpus/play/ltd.tcool.tankvolume.png"
+ },
+ "com.pixelsdo.tankvolumecalculatorpro": {
+  "title": "Tank Volume Calculator Pro - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/I9EKY53h0hRW8-vetRf97k_oumy1B9Dlb7_t7xojHoh-_1iTYkPQOGonGJ6rWSTeOri88Ay6lnoDZQsGZzb1Vg=s0-br30",
+  "file": "validation/corpus/play/com.pixelsdo.tankvolumecalculatorpro.png"
+ },
+ "com.regaltanks.tankcalculator": {
+  "title": "Tank Calc Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/m17FkHK3By8QIZHkCDU2-y6yxAZY0Rd4W2n5V8v2DG8cwKUepdNVW63ANaT30HzqMhaYA7UO4BG0KO0b_deyvA=s0-br30",
+  "file": "validation/corpus/play/com.regaltanks.tankcalculator.png"
+ },
+ "com.trickuweb.tankcalculator": {
+  "title": "Tank Volume Calculator App - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/bgWAHcpVGaSCf1ygRctEkE54y0L8Yp2wSAAm6mPOU96YfpMHSionUFSlko8iNuRHFlP_v5fsiEthDerL_8hD=s0-br30",
+  "file": "validation/corpus/play/com.trickuweb.tankcalculator.png"
+ },
+ "com.barchinet.tankvolume": {
+  "title": "Tank Volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/XIepfQKsA7O2EozHyptDAtciSbqsIefgiaEn1_HWArao7HX89urpjRESg7LQjLBEs4X1CK__etNg9ZvD_I6-Hg=s0-br30",
+  "file": "validation/corpus/play/com.barchinet.tankvolume.png"
+ },
+ "com.sumitindia.sumit_calculator": {
+  "title": "Sumit Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/pag5KmsxSSGMOxFvNQ51x8P7CKMIaHla5gX9VNyAHCaaJl9-3BsnSE9u_P7ScZfgn7auWC_hv0zvxg_9hHGoP5g=s0-br30",
+  "file": "validation/corpus/play/com.sumitindia.sumit_calculator.png"
+ },
+ "ru.knnv.cisterna": {
+  "title": "Tank volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/q7GHkofEzrW7v7TVXuo_R3VOYW7w_S8t-2QUjlD9R9j_-F44nI0UTFF7lZrksECD5P_PbGoEU9k7bLfInI9_=s0-br30",
+  "file": "validation/corpus/play/ru.knnv.cisterna.png"
+ },
+ "com.v.s.Volume_tanks_f": {
+  "title": "Tank volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/1vxa-zJEPNL27COqqz-bvXFiVSJ0YA1txPXEAt3fmp9PRf7xhcP7SNsu6McdlzSbY6tY4lPp5OhgmB5Jinmk7A=s0-br30",
+  "file": "validation/corpus/play/com.v.s.Volume_tanks_f.png"
+ },
+ "com.sklabs.tankvolumecalc": {
+  "title": "Tank Volume Calc - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/FOkgEiKHETaiCgn3_gsazWg-ldYVSafXg9p1gpVxPvxshn5nUwD_J7dNVU6bktP4h7KmxoxI7_Z_o0lfHLn4IQ=s0-br30",
+  "file": "validation/corpus/play/com.sklabs.tankvolumecalc.png"
+ },
+ "ru.sotnikov.tankvolumepay": {
+  "title": "Tank volume Pro - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/J5VXlxW1YAVU76D5dW9IIa8BkQpqP9dk3Z2uaT5k4jpb5Xv6iMI2tRFgtdrt2Jco7FBLlTLv8-Qjwo06qCQaBhc=s0-br30",
+  "file": "validation/corpus/play/ru.sotnikov.tankvolumepay.png"
+ },
+ "com.sanca.tankvolume": {
+  "title": "Tank Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/yJjTaOfO1cqCTg6zBoffRLzJghOFfe-UnSVi9e_geS_rz5VweNvIdKoQ_WtPUBGtTbbJos1G-O5MCwrSD2Rw1Q=s0-br30",
+  "file": "validation/corpus/play/com.sanca.tankvolume.png"
+ },
+ "com.v.s.Volume_tanks": {
+  "title": "Tank volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/jWoXEF52sGvGky3PMgSTlECrlKR5_mz9Dvekdw5doj9Pa9Y_MBXkzD6XGT0fczNtT0CVvgOORVVFPLl95QJm=s0-br30",
+  "file": "validation/corpus/play/com.v.s.Volume_tanks.png"
+ },
+ "com.whooshxd.behalterinhalt": {
+  "title": "Tank volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/bNxkD0Wm1FIAcQzXLgUbNTVmyREbnkE9nfjsjHakp5UsYRgdgeHDvOQ8KY2GyVN0P-B_RmDUIF_-erK9-Ox0Rg=s0-br30",
+  "file": "validation/corpus/play/com.whooshxd.behalterinhalt.png"
+ },
+ "ca.energeticcode.tankcalculator": {
+  "title": "Tank Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/AJA20CBGahU-F2LCEuLo_so49tY5-dZ6hcD9Yv0ERS_0kurCyXseepWGDNCdozt_ZXvpyBgGEHdtEjzqxrxS=s0-br30",
+  "file": "validation/corpus/play/ca.energeticcode.tankcalculator.png"
+ },
+ "lar.capv.tankvolume": {
+  "title": "Tank Volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/h8Ql6kFchACiY3ZjUn7dWuPBxpMCQ6cdiU4HI5lcft6mEtexRCSs6sGzP7uerEUzv3mMzNSMXKZgq7p2oNz19eQ=s0-br30",
+  "file": "validation/corpus/play/lar.capv.tankvolume.png"
+ },
+ "com.hilti.mobile.volcalc": {
+  "title": "Hilti Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/EBEVmH4ojC4kS17NKhJOBU-ZFGU2Z2UMkkz25WD1nRTj3uXsdd3opCoJ7TbO_WpqSg3RY3eE4z65afX4yjyMkdk=s0-br30",
+  "file": "validation/corpus/play/com.hilti.mobile.volcalc.png"
+ },
+ "com.volumecals": {
+  "title": "Volume calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/s6x1L3O6nNESZgzw8GvHiUuE-KR7BV5hVGVjlj9kVYkQRZ_bGftOHLh3JEOQiDMiMmzcQI7nqI9dnwVRBsNYYQ=s0-br30",
+  "file": "validation/corpus/play/com.volumecals.png"
+ },
+ "com.calculatorio.cylinder_volume": {
+  "title": "Cylinder Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/Payg9WJx31Wi09BQI1g5fe97P1RV805NoB5VSuUSCtzT_FFSjTy6COZwSm11TYzu5NanEW94wSpgC_OTryOz=s0-br30",
+  "file": "validation/corpus/play/com.calculatorio.cylinder_volume.png"
+ },
+ "com.zaptrapp.fueldensityandvolumecalculator": {
+  "title": "Fuel Density &amp; Tank Volume - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/aseLLYcZCnPWHzb6ZhvAMfRlEWDWvEdcWRi9l9VQdxxv87PpOAFJRrQrIkjGF4BWHtVgUdd5gYrzJ1vSLJcM=s0-br30",
+  "file": "validation/corpus/play/com.zaptrapp.fueldensityandvolumecalculator.png"
+ },
+ "com.alcordo.aquariumvolumecalculator": {
+  "title": "Aquarium Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/GCsLnGgLFI70NvOJCKE5iU1cJt24s7jgFqCnyAUtF_0Zh2cwB8JwhrPPBmzeOZIuJDQN81MaQ5_n5Yu5twAQbQ=s0-br30",
+  "file": "validation/corpus/play/com.alcordo.aquariumvolumecalculator.png"
+ },
+ "com.trelleborg.tss.avc": {
+  "title": "Area Volume Calculator - Apps on Google Play",
+  "icon": "https://play-lh.googleusercontent.com/PW0PSS831DZgCrLNe0iMg7P8afN2R2p0VS6_DG8LMkfFmYVmsyZLN8p9FXtvW8HDDLMiSZbdUWbjOrGnGJBXvg=s0-br30",
+  "file": "validation/corpus/play/com.trelleborg.tss.avc.png"
+ }
+}
