@@ -1,0 +1,65 @@
+{
+  "play-store-feature-1024x500.png": {
+    "px": [
+      1024,
+      500
+    ],
+    "use": "Google Play feature graphic"
+  },
+  "x-post-1600x900.png": {
+    "px": [
+      1600,
+      900
+    ],
+    "use": "X / LinkedIn post 16:9"
+  },
+  "facebook-cover-1640x624.png": {
+    "px": [
+      1640,
+      624
+    ],
+    "use": "Facebook cover"
+  },
+  "linkedin-banner-1584x396.png": {
+    "px": [
+      1584,
+      396
+    ],
+    "use": "LinkedIn banner"
+  },
+  "story-1080x1920.png": {
+    "px": [
+      1080,
+      1920
+    ],
+    "use": "Story 9:16"
+  },
+  "avatar-1024.png": {
+    "px": [
+      1024,
+      1024
+    ],
+    "use": "square avatar"
+  },
+  "avatar-512.png": {
+    "px": [
+      512,
+      512
+    ],
+    "use": "square avatar (small)"
+  },
+  "youtube-avatar-800.png": {
+    "px": [
+      800,
+      800
+    ],
+    "use": "YouTube avatar"
+  },
+  "og-image-1200x630.png": {
+    "px": [
+      1200,
+      630
+    ],
+    "use": "Open Graph / link preview"
+  }
+}

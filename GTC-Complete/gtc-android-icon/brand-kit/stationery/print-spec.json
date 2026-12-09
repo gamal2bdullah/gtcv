@@ -1,0 +1,43 @@
+{
+  "units": "mm",
+  "proof_dpi": 300,
+  "business_card": {
+    "trim": [
+      85,
+      55
+    ],
+    "bleed": 3,
+    "safe": 8,
+    "colour": "navy front / paper back"
+  },
+  "letterhead": {
+    "trim": [
+      210,
+      297
+    ],
+    "bleed": 0,
+    "margins": 20,
+    "baseline_grid": 6
+  },
+  "envelope": {
+    "trim": [
+      220,
+      110
+    ],
+    "bleed": 0
+  },
+  "ink": {
+    "navy": "C100 M88 Y34 K24",
+    "cyan": "C76 M7 Y0 K0",
+    "single_ink": "100% K artwork in print/"
+  },
+  "files": "every piece ships as vector PDF + 300 dpi PNG + the source SVG",
+  "placeholders": [
+    "[ YOUR NAME ]",
+    "[ ROLE ]",
+    "[ +000 000 0000 ]",
+    "[ you@domain ]",
+    "[ city · country ]"
+  ],
+  "note": "contact details are intentionally empty — nothing was invented"
+}
