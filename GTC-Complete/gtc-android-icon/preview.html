@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTC — Package Preview v5</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#070D18;color:#E9F1FB;font-family:Tahoma,Arial,sans-serif;padding:26px 18px 50px}
+  .wrap{max-width:1060px;margin:0 auto}
+  h1{font-size:23px;margin:0 0 6px;text-align:center}
+  .sub{text-align:center;color:#8FA6C4;font-size:13.5px;line-height:1.85;margin:0 0 24px}
+  h2{font-size:15px;color:#45E4F2;margin:30px 0 12px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:7px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px;align-items:start}
+  .card{background:#0C1B30;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:14px;text-align:center}
+  .card img{display:block;margin:0 auto;max-width:100%;height:auto}
+  .card p{margin:10px 0 0;font-size:11.5px;color:#8FA6C4;line-height:1.6}
+  .circle{clip-path:circle(50%)} .squircle{border-radius:26%}
+  .row{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-end;background:#0C1B30;border-radius:16px;padding:20px}
+  .row .it{text-align:center}
+  .row .it img{display:block;margin:0 auto}
+  .row .it span{display:block;margin-top:7px;font-size:10px;color:#7D93B1}
+  .checker{background:repeating-conic-gradient(#12304f 0% 25%, #0F2A52 0% 50%) 50%/16px 16px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  td,th{padding:7px 9px;border-bottom:1px solid rgba(255,255,255,.07);text-align:right;vertical-align:top}
+  th{color:#45E4F2;font-weight:normal;font-size:12px}
+  code{color:#7DD3E8;font-family:Consolas,monospace;font-size:11.5px;direction:ltr;display:inline-block}
+  .ok{color:#3DDC97} .warn{color:#F5B457}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>GTC — حزمة الموارد · v7</h1>
+  <p class="sub">الملاحظات الأربع الأخيرة مُعالجة: <b>Maskable 77.3%</b> · <b>SVG معتم في المانيفست</b> ·
+  <b>جدول تباين حقيقي</b> · <b>ICO بـ 16/32/48</b>.<br>كل صورة أدناه هي الملف الحقيقي من الحزمة.</p>
+
+  <h2>الأيقونة — أقنعة النظام</h2>
+  <div class="grid">
+    <div class="card"><img class="circle" src="res/mipmap-xxxhdpi/ic_launcher_round.png" width="150" height="150" alt=""><p>دائري (Pixel)</p></div>
+    <div class="card"><img class="squircle" src="res/mipmap-xxxhdpi/ic_launcher.png" width="150" height="150" alt=""><p>Squircle (One UI)</p></div>
+    <div class="card"><img src="web/maskable-512x512.png" width="150" height="150" class="circle" alt=""><p>Maskable — 77.3%</p></div>
+  </div>
+
+  <h2>مقاسات النظام</h2>
+  <div class="row">
+    <div class="it"><img src="res/mipmap-mdpi/ic_launcher.png" width="48" height="48" alt=""><span>48</span></div>
+    <div class="it"><img src="res/mipmap-hdpi/ic_launcher.png" width="72" height="72" alt=""><span>72</span></div>
+    <div class="it"><img src="res/mipmap-xhdpi/ic_launcher.png" width="96" height="96" alt=""><span>96</span></div>
+    <div class="it"><img src="res/mipmap-xxhdpi/ic_launcher.png" width="144" height="144" alt=""><span>144</span></div>
+    <div class="it"><img src="res/mipmap-xxxhdpi/ic_launcher.png" width="192" height="192" alt=""><span>192</span></div>
+  </div>
+
+  <h2>الطبقات · الماسترز · المقاسات الصغيرة</h2>
+  <div class="grid">
+    <div class="card checker"><img src="brandsrc/GTC-mark-transparent-512.png" width="132" height="132" alt=""><p>foreground — شفاف</p></div>
+    <div class="card checker"><img src="brandsrc/GTC-mark-mono-512.png" width="132" height="132" alt=""><p>أحادي — حبر واحد</p></div>
+    <div class="card checker"><img src="brandsrc/GTC-mark-on-light-512.png" width="132" height="132" style="background:#F2F7FB;border-radius:10px" alt=""><p>on-light</p></div>
+    <div class="card checker"><img src="brandsrc/GTC-mark-small-32.png" width="64" height="64" alt=""><p>small 32</p></div>
+    <div class="card checker"><img src="brandsrc/GTC-mark-small-16.png" width="32" height="32" alt=""><p>small 16</p></div>
+  </div>
+
+  <h2>النسخة الصغيرة — ثلاثة ألوان (v6)</h2>
+  <div class="grid">
+    <div class="card checker"><img src="brandsrc/GTC-mark-small-32.png" width="96" height="96" alt=""><p>على داكن</p></div>
+    <div class="card" style="background:#F2F7FB"><img src="brandsrc/GTC-mark-small-on-light-32.png" width="96" height="96" alt=""><p style="color:#5A7899">على فاتح — سماوي أعمق 3.15:1</p></div>
+    <div class="card" style="background:#F2F7FB"><img src="brandsrc/GTC-mark-small-mono-32.png" width="96" height="96" alt=""><p style="color:#5A7899">أحادي — بعدسة مُزاحة</p></div>
+  </div>
+
+  <h2>مظاهر iOS (Default · Dark · Tinted)</h2>
+  <div class="grid">
+    <div class="card"><img src="ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="132" height="132" style="border-radius:26px" alt=""><p>Default — بلا ألفا</p></div>
+    <div class="card"><img src="ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024-dark.png" width="132" height="132" style="border-radius:26px" alt=""><p>Dark — كحلي أغمق</p></div>
+    <div class="card" style="background:#7A8DA3"><img src="ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024-tinted.png" width="132" height="132" style="border-radius:26px" alt=""><p style="color:#EAF2FF">Tinted — بخلفية شفافة</p></div>
+  </div>
+
+  <h2>الويب و iOS</h2>
+  <div class="row">
+    <div class="it"><img src="web/favicon-16x16.png" width="16" height="16" alt=""><span>16</span></div>
+    <div class="it"><img src="web/favicon-32x32.png" width="32" height="32" alt=""><span>32</span></div>
+    <div class="it"><img src="web/favicon-48x48.png" width="48" height="48" alt=""><span>48</span></div>
+    <div class="it"><img src="web/apple-touch-icon.png" width="110" height="110" style="border-radius:22px" alt=""><span>180</span></div>
+    <div class="it"><img src="web/gtc-icon.svg" width="110" height="110" style="border-radius:22px" alt=""><span>manifest SVG</span></div>
+    <div class="it"><img src="ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="110" height="110" style="border-radius:22px" alt=""><span>iOS 1024</span></div>
+  </div>
+
+  <h2>حالة التحقق (v7)</h2>
+  <table>
+    <tr><th>البند</th><th>الحالة</th></tr>
+    <tr><td>فحص QA حقيقي (لا شرط زائف)</td><td class="ok">مقارنة عدد الملفات/المدخلات بالواقع — 81 = 81</td></tr>
+    <tr><td>تقرير checks.txt مطابق للبناء</td><td class="ok">يُكتب بواسطة المدقق + qa.sh حتى التقارب</td></tr>
+    <tr><td>أعداد الوثائق</td><td class="ok">تُولَّد من FACTS.json (9 SVG · 3 مداخل iOS · 25 PNG)</td></tr>
+    <tr><td>اختبار تعرّف بشري</td><td class="warn">جاهز · غير منفَّذ (خانات النتائج فارغة عن قصد)</td></tr>
+    <tr><td>مسح 20–30 علامة</td><td class="warn">جزئي — 7 أنماط مع تصريح بالحدود</td></tr>
+    <tr><td>بحث علامات تجارية</td><td class="warn">خارج النطاق</td></tr>
+  </table>
+
+  <h2>حالة الملاحظات</h2>
+  <table>
+    <tr><th>الملاحظة</th><th>الحالة</th></tr>
+    <tr><td>Maskable أصغر من الأيقونة العادية (51.17%)</td><td class="ok">77.3% — نصف قطر 198px داخل أمان 204.8px</td></tr>
+    <tr><td>SVG المانيفست أبيض على شفاف</td><td class="ok">gtc-icon.svg معتم + maskable.svg؛ الماستر الشفاف غير مُشار إليه</td></tr>
+    <tr><td>ادعاء «كل الأزواج تتجاوز AA»</td><td class="ok">حُذف — الجدول الحقيقي في README §5</td></tr>
+    <tr><td>ICO بلا 48×48</td><td class="ok">16 / 32 / 48</td></tr>
+    <tr><td>Small للخلفية الفاتحة</td><td class="ok">GTC-mark-small-on-light.svg + PNG</td></tr>
+    <tr><td>Small أحادي</td><td class="ok">GTC-mark-small-mono.svg</td></tr>
+    <tr><td>السماوي على الخلفيات الفاتحة</td><td class="ok">#0098B8 → 3.15:1 مع Paper (كان 2.25)</td></tr>
+    <tr><td>مظاهر iOS الحديثة</td><td class="ok">Default + Dark + Tinted بألفا صحيح</td></tr>
+    <tr><td>مدقق يقبل ZIP</td><td class="ok">tools/verify.py &lt;zip&gt; — 84 فحصاً</td></tr>
+    <tr><td>اختبار على أجهزة حقيقية</td><td class="warn">لم يُنفَّذ — لا Android SDK في البيئة</td></tr>
+  </table>
+</div>
+</body>
+</html>

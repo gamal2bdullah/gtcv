@@ -1,0 +1,13 @@
+Inter is licensed under the SIL Open Font License, Version 1.1.
+
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This licence permits bundling the font inside documents and packages, embedding
+it in software, and using it commercially, provided the font is not sold on its
+own and the Reserved Font Name is not reused for a modified version.
+
+Full text: https://openfontlicense.org/open-font-license-official-text/
+
+The files in this folder are STATIC INSTANCES (weights 700 and 500) generated
+from the upstream variable font with fontTools; outlines are unmodified.

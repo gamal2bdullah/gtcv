@@ -1,0 +1,36 @@
+{
+  "model_space": "512x512",
+  "centre": [
+    256.0,
+    256.0
+  ],
+  "centreline_radius": 140.0,
+  "stroke": 46.0,
+  "outer_radius": 163.0,
+  "counter_radius": 117.0,
+  "level_y": 256.0,
+  "level_offset_from_centre": 0.0,
+  "declared_fill_percent": 50.0,
+  "aperture_terminal_deg": -63.0,
+  "arm_junction_deg": -8.0,
+  "mark_to_canvas_percent": 63.67,
+  "android_safe_zone_dp": 66,
+  "android_mark_dp": 64,
+  "palette": {
+    "navy": "#0F2A52",
+    "cyan": "#06B6D4",
+    "white": "#FFFFFF",
+    "paper": "#F2F7FB",
+    "ink": "#0A1D33"
+  },
+  "contrast": {
+    "navy/white": 14.25,
+    "navy/cyan": 5.87,
+    "white/cyan": 2.43,
+    "paper/cyan": 2.25,
+    "paper/ink": 15.75,
+    "ink/cyan": 7.0
+  },
+  "maskable_scale": 1.235,
+  "maskable_span_percent": 78.63
+}
