@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gtc_navy">#0F2A52</color>
+    <color name="gtc_white">#FFFFFF</color>
+    <color name="gtc_cyan">#06B6D4</color>
+    <color name="gtc_deep_cyan">#0098B8</color>
+    <color name="gtc_paper">#F2F7FB</color>
+    <color name="gtc_ink">#0A1D33</color>
+    <color name="gtc_mid">#5A6B82</color>
+    <color name="gtc_line">#DCE5EF</color>
+    <color name="gtc_dark_bg">#061223</color>
+</resources>

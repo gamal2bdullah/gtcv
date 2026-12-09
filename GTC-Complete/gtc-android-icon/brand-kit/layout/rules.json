@@ -1,0 +1,45 @@
+{
+  "mark_revision": "GTC-MARK-1",
+  "mark_hash": "985d1d7d84d71bff",
+  "ink_box": [
+    93.0,
+    93.0,
+    419.0,
+    419.0
+  ],
+  "mark_units": {
+    "R": 140.0,
+    "T": 46.0,
+    "RO": 163.0,
+    "RI": 117.0,
+    "aperture_deg": [
+      -63.0,
+      -8.0
+    ],
+    "arm_length": 271.0,
+    "level": 256.0,
+    "fill_percent": 50.0
+  },
+  "clear_space": "0.25 × outer diameter (163 units) = 81.5 units on every side",
+  "minimum_size": {
+    "print": "10 mm",
+    "digital": "24 px (icon build below this)"
+  },
+  "spacing_base": 4,
+  "do_not": [
+    "recolour",
+    "stretch",
+    "rotate",
+    "outline only",
+    "busy imagery",
+    "low-contrast liquids",
+    "add shadows or gradients",
+    "re-space the lockup"
+  ],
+  "allowed": [
+    "colourway swap inside the palette",
+    "single-ink lens cut",
+    "Arabic bilingual line",
+    "mark-only crop for icons"
+  ]
+}

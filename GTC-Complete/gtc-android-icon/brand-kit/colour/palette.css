@@ -1,0 +1,16 @@
+:root{
+  --gtc-navy: #0F2A52;
+  --gtc-white: #FFFFFF;
+  --gtc-cyan: #06B6D4;
+  --gtc-deep-cyan: #0098B8;
+  --gtc-paper: #F2F7FB;
+  --gtc-ink: #0A1D33;
+  --gtc-mid: #5A6B82;
+  --gtc-line: #DCE5EF;
+  --gtc-dark-bg: #061223;
+}
+
+/* type roles */
+.gtc-type-display{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
+.gtc-type-label{font-family:Inter,system-ui,sans-serif;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.gtc-type-ar{font-family:'Kufam',system-ui,sans-serif;font-weight:500}
